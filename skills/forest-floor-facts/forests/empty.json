@@ -1,0 +1,112 @@
+{
+ "card": 1,
+ "id": "empty",
+ "state": "EMPTY. Copy it, give it a name, fill it",
+ "forest": {
+  "name": "",
+  "region": "",
+  "season": "",
+  "shelf": "",
+  "age": {"unit": "years", "flag": "not found", "looked": "", "until_then": ""},
+  "height_above_sea": {"unit": "m", "flag": "not found", "looked": "", "until_then": ""}
+ },
+ "for_luke": [],
+ "sources": {
+  "ours": {"what": "Our own choice", "where": "this card", "read": "nothing to read: the reason stands with the number"},
+  "name-it": {"what": "", "where": "", "read": ""}
+ },
+ "trees": [
+  {
+   "id": "name-it",
+   "name": "",
+   "latin": "",
+   "mesh_code": "",
+   "per_hectare": {"unit": "per hectare", "flag": "not found", "looked": "", "until_then": ""},
+   "height": {"unit": "m", "flag": "not found", "looked": "", "until_then": ""},
+   "drops": []
+  }
+ ],
+ "layers": {
+  "needle_cover": {"unit": "%", "flag": "not found", "looked": "", "until_then": ""},
+  "needle_depth": {"unit": "cm", "flag": "not found", "looked": "", "until_then": ""},
+  "leaf_cover": {"unit": "%", "flag": "not found", "looked": "", "until_then": ""},
+  "moss_cover": {"unit": "%", "flag": "not found", "looked": "", "until_then": ""},
+  "moss_depth": {"unit": "cm", "flag": "not found", "looked": "", "until_then": ""},
+  "lichen_cover": {"unit": "%", "flag": "not found", "looked": "", "until_then": ""},
+  "soft_layer_depth": {"unit": "cm", "flag": "not found", "looked": "", "until_then": ""},
+  "bare_soil": {"unit": "%", "flag": "not found", "looked": "", "until_then": ""}
+ },
+ "nature": {
+  "sticks_thin": {"unit": "m per m2", "flag": "not found", "looked": "", "until_then": ""},
+  "sticks_middle": {"unit": "m per m2", "flag": "not found", "looked": "", "until_then": ""},
+  "sticks_thick": {"unit": "m per m2", "flag": "not found", "looked": "", "until_then": ""},
+  "logs_8_to_23_cm": {"unit": "per 100 m2", "flag": "not found", "looked": "", "until_then": ""},
+  "logs_over_23_cm": {"unit": "per 100 m2", "flag": "not found", "looked": "", "until_then": ""},
+  "stones": {"unit": "per 100 m2", "flag": "not found", "looked": "", "until_then": ""}
+ },
+ "fall": {
+  "twigs": {"unit": "g per m2 per year", "flag": "not found", "looked": "", "until_then": ""},
+  "cones": {"unit": "g per m2 per year", "flag": "not found", "looked": "", "until_then": ""},
+  "bark": {"unit": "g per m2 per year", "flag": "not found", "looked": "", "until_then": ""},
+  "needles": {"unit": "g per m2 per year", "flag": "not found", "looked": "", "until_then": ""},
+  "leaves": {"unit": "g per m2 per year", "flag": "not found", "looked": "", "until_then": ""}
+ },
+ "pieces": [
+  {
+   "id": "name-it",
+   "name": "",
+   "recipe": "twig",
+   "recipe_state": "none",
+   "from_trees": ["name-it"],
+   "laid": false,
+   "why_not": "",
+   "length": {"unit": "cm", "flag": "not found", "looked": "", "until_then": ""},
+   "thickness": {"unit": "mm", "flag": "not found", "looked": "", "until_then": ""},
+   "count_nature": {"unit": "per m2", "flag": "not found", "looked": "", "until_then": ""},
+   "count_laid": {"unit": "per m2", "flag": "not found", "looked": "", "until_then": ""},
+   "spread": [
+    {
+     "tree": "name-it",
+     "between": "fewer and fewer",
+     "full": {"unit": "m", "flag": "not found", "looked": "", "until_then": ""},
+     "none": {"unit": "m", "flag": "not found", "looked": "", "until_then": ""}
+    }
+   ],
+   "sunk": {"unit": "%", "flag": "not found", "looked": "", "until_then": ""},
+   "colours": {
+    "outside": {"unit": "of 255", "flag": "not found", "looked": "", "until_then": "ask Luke for a photo. Until his yes to it, painting stops"}
+   },
+   "detail": {},
+   "made_from": []
+  }
+ ],
+ "rules": [
+  {"rule": "", "holds": "", "laying": "none", "strength": null, "src": ""}
+ ],
+ "never": [],
+ "files": [
+  {"id": "name-it", "what": "", "where": "", "licence": "", "used_for": "", "of_tree": "", "yes": "not asked", "yes_for": [], "yes_words": []}
+ ],
+ "game": {
+  "scene": null,
+  "forest_file": null,
+  "standing_file": null,
+  "places_file": null,
+  "floor_meshes": [],
+  "log_meshes": [],
+  "log_over": {"unit": "m", "flag": "not found", "looked": "", "until_then": ""},
+  "trunk_meshes": [],
+  "not_trunks": [],
+  "eye_height": {"unit": "m", "flag": "not found", "looked": "", "until_then": ""},
+  "light_picture_side": {"unit": "m", "flag": "not found", "looked": "", "until_then": ""},
+  "light_floor": "",
+  "light_level": {"unit": "of 255", "flag": "not found", "looked": "", "until_then": ""},
+  "free_triangles": {"unit": "triangles", "flag": "not found", "looked": "", "until_then": ""},
+  "near_log_share": {"unit": "%", "flag": "not found", "looked": "", "until_then": ""},
+  "moss_share": {"unit": "%", "flag": "not found", "looked": "", "until_then": ""},
+  "standing_places": {"unit": "places", "flag": "not found", "looked": "", "until_then": ""},
+  "spots": {"unit": "places", "flag": "not found", "looked": "", "until_then": ""},
+  "phone_pictures": {"unit": "per second", "flag": "not found", "looked": "", "until_then": ""},
+  "phone_memory": {"unit": "GB", "flag": "not found", "looked": "", "until_then": ""}
+ }
+}

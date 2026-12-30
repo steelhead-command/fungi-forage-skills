@@ -1,0 +1,29 @@
+# The playthrough walk runner (W93; copied from the W237 hunt's build/w237-xcui on the mini, 17 Nov 2026).
+# Not part of the game's targets: an empty host app plus a UI-test bundle that drives the installed game
+# by its bundle id com.thundergrouse.fungifriends. Generate in a scratch copy (the run script does), never here.
+name: FungiPlaythrough
+options:
+  bundleIdPrefix: local.playthrough
+  deploymentTarget: { iOS: "17.0" }
+settings:
+  base:
+    CODE_SIGNING_ALLOWED: "NO"
+    CODE_SIGN_IDENTITY: ""
+    GENERATE_INFOPLIST_FILE: "YES"
+    SWIFT_VERSION: "5.0"
+targets:
+  PTHost:
+    type: application
+    platform: iOS
+    sources: [Host]
+    settings: { base: { PRODUCT_BUNDLE_IDENTIFIER: local.playthrough.host, INFOPLIST_KEY_UILaunchScreen_Generation: "YES" } }
+  PTWalks:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [UITests]
+    dependencies: [{ target: PTHost }]
+    settings: { base: { TEST_TARGET_NAME: PTHost, PRODUCT_BUNDLE_IDENTIFIER: local.playthrough.walks } }
+schemes:
+  FungiPlaythrough:
+    build: { targets: { PTHost: all, PTWalks: [test] } }
+    test: { targets: [PTWalks] }

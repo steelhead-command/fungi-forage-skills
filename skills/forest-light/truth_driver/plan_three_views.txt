@@ -1,0 +1,7 @@
+# The three golden views (old growth), from W1086 plan_main.txt lines 1 to 3 and 12 to 13.
+# L view <k>: launch with -view k (k counts from 0, so "view 1" is the game's View 2).  T <name> <turns of 60 degrees> <pitch change>
+L view 1
+T v2_turn2 2 0
+T v2_turn4 4 0
+L view 0
+T v1_turn4 4 0

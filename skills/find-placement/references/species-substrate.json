@@ -1,0 +1,251 @@
+{
+  "table": "find-placement species x forest kind x substrate, v1.0 (7 Nov 2026, W66 step 0)",
+  "rule": "Built ONLY from the sources named in `sources`. Nothing invented: a fact not in a source is null and listed in `gaps`. The 5 species of the board's species.v1 file (handoff/v5/board/species/v5-species.json) take their `grows` from THAT file at run time (scripts/placement.py reads it; the copies below are for reading only and are marked from_species_v1). Every other species is a candidate row for species.v2: nothing here changes the contract.",
+  "grows_levels": {
+    "yes": "a source places it in that forest kind (by stand age or forest type). Place it.",
+    "if_logs": "wood grower: only on log spots in stands of that kind that have logs (V43).",
+    "host_match": "the source names only host trees, and those trees are the main trees of that kind (Douglas-fir, western hemlock, western redcedar: old growth, new growth, timber plantation). Same basis as V47 (blue knight, Luke: 'Let's just do underconifers'). Off by default (V41: '[p] cells stay off'); placement.py --host-match places it labelled [p host-match] for a rough draft, pending a V47-style ruling from Luke. Alder creek and burn never get host_match from conifer hosts (V47: 'not in alder creek or burn stands'; RESULT-W20: alder creek 'no source (conifer hosts) [p]').",
+    "unclear": "partial source (wrong region, wrong host, missing elevation). Not placed.",
+    "no_source": "nothing says it grows there. Not placed.",
+    "not_surface": "it fruits underground: no surface spot can show it (V19 needs a stem base to break). Not placed until a dig mechanic exists."
+  },
+  "habitats": ["old_growth", "new_growth", "timber_plantation", "alder_creek", "burn"],
+  "habitat_trees": {
+    "src": "Art/maps/oregon/stands/presets.json habitats.*.trees.species (sourced stand data)",
+    "old_growth": "Douglas-fir, western hemlock, western redcedar, Pacific yew, bigleaf maple / Pacific dogwood",
+    "new_growth": "Douglas-fir (>88 % basal area), western hemlock, western redcedar, hardwoods [p species]",
+    "timber_plantation": "Douglas-fir (>88 %), western hemlock, western redcedar",
+    "alder_creek": "red alder, western hemlock, Pacific yew, bigleaf maple, western redcedar, Douglas-fir",
+    "burn": "fire-killed conifers, ~50 % live overstory; 92 % of duff consumed (dickinson2026)"
+  },
+  "sources": {
+    "SPV1": "handoff/v5/board/species/v5-species.json, contract species.v1 (V41, V43, V47, V71; RESULT-W20)",
+    "CAND": "Fungi friends/Context-Library/cascadia/species-candidates.md (compiled 2026-10-23), row number given",
+    "ECO": "Fungi friends/Context-Library/cascadia/ecozones.md, line given (cites Pilz et al. 2003 PNW-GTR-576 [2], Smith et al. 2002 Can. J. Bot. 80:186-204 [4], Larson et al. 2016 [18])",
+    "HOST": "Fungi friends/Context-Library/cascadia/host-trees.md, line given",
+    "W20C": "Art/finds3d/W20-CHOICE.md on ls/v5-oregon-art (habitat table, 6 Nov 2026)",
+    "C3": "handoff/v5/board/DECISIONS-V5.md C3 (brackets)",
+    "NORD": "species.v1 nordmarka block (Norway-only species, 'keep the Pacific Northwest ones off the Northwest map', V52)"
+  },
+  "substrates": {
+    "soil_litter": "forest floor soil, duff, needle litter (spots.v1 surface ground)",
+    "moss": "moss on the forest floor (spots.v1 moss, host ground)",
+    "tree_base": "base of a living tree; the host species matters (spots.v1 trunk_foot, host trunk:<id>)",
+    "roots": "roots near a tree (no spots.v1 surface: read as trunk_foot or ground within 1 m of a trunk) [gap]",
+    "stump": "spots.v1 stump_top / stump_side",
+    "fallen_log": "spots.v1 log_side / log_top",
+    "buried_wood": "woody debris in or under the litter (no spots.v1 surface: ground spot next to a log or with debris) [gap]",
+    "wood_chips": "spots.v1 substrate_bed (beds, yards; not in forest stands)",
+    "cone": "a Douglas-fir cone on the floor (no spots.v1 surface: ground spot plus a cone object) [gap]",
+    "dung": "not in any stand",
+    "underground": "no surface"
+  },
+  "species": [
+    {
+      "id": "northern_red_belt", "name": "Northern red belt", "latin": "Fomitopsis mounceae", "from_species_v1": true,
+      "kind": "bracket", "substrates": ["fallen_log"], "surfaces": ["log_side"], "needs_bracket_spot": true,
+      "substrate_quote": "Dead wood of conifers and hardwoods; sometimes on living trees (CAND row 1)",
+      "where_on_object": "C3: 'at most three bracket fungi per log, and some logs only have one'; 'pore surface faces the ground, hard woody top to the sky, woody tissue joined straight onto the wood'; 'on a fallen log new shelves form level with the ground (Bunyard, Fungi 2012)'",
+      "max_per_host": 3, "form": "single shelf (C3)",
+      "size_cm": [8, 22], "size_quote": "brackets '8 to 22 cm' (C3, D25 Q4); 'relatively small' for the game (Q6). Source range 7-24 cm (CAND row 1)",
+      "season": "Perennial: visible all year (CAND row 1)", "records": 17740,
+      "habitats": {
+        "old_growth": {"grows": "if_logs", "src": "SPV1 / V43"}, "new_growth": {"grows": "if_logs", "src": "SPV1 / V43"},
+        "timber_plantation": {"grows": "if_logs", "src": "SPV1 / V43"}, "alder_creek": {"grows": "if_logs", "src": "SPV1 / V43, V70"},
+        "burn": {"grows": "if_logs", "src": "SPV1 / V43, V70"}
+      },
+      "gaps": ["no source by stand age (placement is Luke's V43 ruling)", "alder not named as a host (hardwoods are)"]
+    },
+    {
+      "id": "pacific_golden_chanterelle", "name": "Pacific golden chanterelle", "latin": "Cantharellus formosus", "from_species_v1": true,
+      "kind": "ground", "substrates": ["soil_litter", "moss"], "surfaces": ["ground", "moss"], "mycorrhizal": true,
+      "substrate_quote": "ECM with Western hemlock, Douglas-fir, Sitka spruce (CAND row 29)",
+      "where_on_object": "on the ground near live host trees: after a clearcut 'only two chanterelles were obtained from the end of a clearcut transect within 20 m of live trees' (W20C, Pilz 2003 p. 50); 'generally fruit in the same spot year after year' (HOST line 128)",
+      "host_within_m": 20, "form": null,
+      "size_cm": [3, 10], "size_quote": "Funnel-ish cap 3-10 cm (CAND row 29)",
+      "season": "Sept-Nov (1999 handbook); 'fall and winter' (Kuo) (CAND row 29)", "records": 3840,
+      "habitats": {
+        "old_growth": {"grows": "yes", "src": "SPV1"}, "new_growth": {"grows": "yes", "src": "SPV1"},
+        "timber_plantation": {"grows": "unclear", "src": "SPV1 (European figure only)"}, "alder_creek": {"grows": "no_source", "src": "SPV1"},
+        "burn": {"grows": "no_source", "src": "SPV1"}
+      },
+      "gaps": ["clusters vs single: no source opened", "plantation: only a European figure"]
+    },
+    {
+      "id": "dark_honey_fungus", "name": "Dark honey fungus", "latin": "Armillaria ostoyae", "from_species_v1": true,
+      "kind": "cluster", "substrates": ["tree_base", "stump", "fallen_log", "roots"], "surfaces": ["trunk_foot", "stump_top", "stump_side", "log_top", "log_side"],
+      "substrate_quote": "Dense clusters at tree bases ... Black bootlace cords run through the wood (CAND row 7); 'a clump on wood; the pick takes the whole clump, its base and black cords stay on the wood' (SPV1)",
+      "where_on_object": "one clump seated on the wood, base and cords on the bark (break-line 7b: lowest 12 mm of the stub on the bark, cords 30-50 % buried)",
+      "max_per_host": null, "form": "dense cluster (CAND row 7)",
+      "size_cm": [4, 8], "size_quote": "Cap 4-8 cm (CAND row 7); a find's width_cm is the whole clump",
+      "season": "Late summer and fall (CAND row 7)", "records": 188,
+      "habitats": {
+        "old_growth": {"grows": "yes", "src": "SPV1"}, "new_growth": {"grows": "yes", "src": "SPV1"},
+        "timber_plantation": {"grows": "yes", "src": "SPV1"}, "alder_creek": {"grows": "no_source", "src": "SPV1"},
+        "burn": {"grows": "unclear", "src": "SPV1 (survives fire, no fruiting record)"}
+      },
+      "gaps": ["DecAID is about the fungus (root disease), not where it fruits", "new growth: source says stands under 30 yr; game new growth is 33-51 yr (V42)"]
+    },
+    {
+      "id": "blue_knight", "name": "Blue knight", "latin": "Albatrellopsis flettii", "from_species_v1": true,
+      "kind": "ground", "substrates": ["soil_litter", "moss"], "surfaces": ["ground", "moss"], "mycorrhizal": true,
+      "substrate_quote": "Terrestrial, solitary to scattered, usually in small clusters in soil under conifers (especially western hemlock) and in mixed forests (MykoWeb, W20C)",
+      "where_on_object": "in soil under conifers, best near western hemlock (spots do not yet carry the nearest tree's species: gap)",
+      "form": "solitary to scattered, usually in small clusters (MykoWeb via W20C)",
+      "size_cm": [5, 20], "size_quote": "Fleshy pored cap 5-20 cm (CAND row 40)",
+      "season": "Fall through mid-winter (CAND row 40)", "records": 483,
+      "habitats": {
+        "old_growth": {"grows": "yes", "src": "SPV1 / V47"}, "new_growth": {"grows": "yes", "src": "SPV1 / V47"},
+        "timber_plantation": {"grows": "yes", "src": "SPV1 / V47"}, "alder_creek": {"grows": "no_source", "src": "SPV1 / V47"},
+        "burn": {"grows": "no_source", "src": "SPV1 / V47"}
+      },
+      "gaps": ["placed by host tree per V47, not by stand age"]
+    },
+    {
+      "id": "burn_morel", "name": "Burn morel [p name]", "latin": "Morchella septimelata", "from_species_v1": true,
+      "kind": "ground", "substrates": ["soil_litter"], "surfaces": ["ground"],
+      "substrate_quote": "in coniferous forests in years following slight to moderate burning (SPV1, English Wikipedia citing Kuo et al. 2012); 'likely restricted to burned soils the first spring' (ECO line 34)",
+      "where_on_object": "on burned soil, not moss (92 % of duff consumed in the burn presets); 'Clumped under 7 m' (ECO line 111, Larson 2016)",
+      "clump_m": 7, "form": "clumped (ECO line 111)",
+      "size_cm": null, "size_quote": null,
+      "season": "First spring only; 'did not fruit in the second year at all' (ECO line 111)", "records": null,
+      "elevation_m": [1000, 2000], "elevation_quote": "fruits at elevations of 1000 to 2000 m (SPV1 quote)",
+      "habitats": {
+        "old_growth": {"grows": "no_source", "src": "SPV1"}, "new_growth": {"grows": "no_source", "src": "SPV1"},
+        "timber_plantation": {"grows": "no_source", "src": "SPV1"}, "alder_creek": {"grows": "no_source", "src": "SPV1"},
+        "burn": {"grows": "yes", "src": "SPV1 / V71"}
+      },
+      "gaps": ["no 3D model in App/Models3D yet (profile only, ls/v5-oregon-art Art/finds3d/burn_morel)", "size not in these sources (see its profile.json)", "burn stands D2S2 772 m, D3S3 877 m, D7S2 671 m lie below the source's 1000 m (the game has no elevation rule; the check warns)"]
+    },
+    {
+      "id": "white_chanterelle", "name": "White chanterelle", "latin": "Cantharellus subalbidus",
+      "kind": "ground", "substrates": ["soil_litter", "moss"], "surfaces": ["ground", "moss"], "mycorrhizal": true,
+      "substrate_quote": "Conifers, 'especially Douglas-fir' (CAND row 30); 'higher-pH soils and deeper duff than the golden' (ECO line 85, Pilz 2003 p. 50)",
+      "where_on_object": "ground with deep duff under Douglas-fir", "host_within_m": 20, "form": null,
+      "size_cm": [5, 10], "size_quote": "White cap 5-10 cm (CAND row 30)",
+      "season": "Fall and winter (CAND row 30)", "records": 944,
+      "habitats": {
+        "old_growth": {"grows": "yes", "src": "ECO line 85: 'Fruits in young and old stands' (Pilz 2003 p. 50); HOST line 128: 25-, 55- and 150-year-old Douglas-fir/hemlock stands"},
+        "new_growth": {"grows": "yes", "src": "HOST line 128: fruits in 25- and 55-year-old Douglas-fir/hemlock stands (Pilz 2003)"},
+        "timber_plantation": {"grows": "unclear", "src": "same reading as the golden chanterelle in SPV1 (no plantation source)"},
+        "alder_creek": {"grows": "no_source", "src": "conifer host only"},
+        "burn": {"grows": "no_source", "src": "none"}
+      },
+      "gaps": ["not in species.v1: needs species.v2 before the app rolls it", "clusters vs single: no source opened"]
+    },
+    {
+      "id": "blue_chanterelle", "name": "Blue chanterelle", "latin": "Polyozellus atrolazulinus (P. multiplex group)",
+      "kind": "ground", "substrates": ["soil_litter", "moss"], "surfaces": ["ground", "moss"], "mycorrhizal": true,
+      "substrate_quote": "Conifers, 'especially spruces and firs', in low wet areas (Kuo, for the group) (CAND row 43)",
+      "where_on_object": "ground in low wet places in old forest", "form": "fused cluster; clusters 'up to one meter across' (CAND row 43)",
+      "size_cm": [2, 8], "size_quote": "Fused cluster of small vases 2-8 cm (CAND row 43)",
+      "season": "Summer and fall (Kuo, for the group) (CAND row 43)", "records": 26,
+      "habitats": {
+        "old_growth": {"grows": "yes", "src": "ECO line 47: blue chanterelle 'rare and found only in old forests' (Pilz 2003 p. 52); ECO line 53 old-growth list"},
+        "new_growth": {"grows": "no_source", "src": "'found only in old forests'"},
+        "timber_plantation": {"grows": "no_source", "src": "'found only in old forests'"},
+        "alder_creek": {"grows": "no_source", "src": "none"}, "burn": {"grows": "no_source", "src": "none"}
+      },
+      "gaps": ["host quote is for the whole group and names spruces and firs, not Douglas-fir", "not in species.v1"]
+    },
+    {
+      "id": "red_juice_tooth", "name": "Red-juice tooth", "latin": "Hydnellum peckii",
+      "kind": "ground", "substrates": ["soil_litter", "moss"], "surfaces": ["ground", "moss"], "mycorrhizal": true,
+      "substrate_quote": "Solitary to scattered, seldom connate, in duff under conifers (Sitka spruce, Douglas fir, western hemlock, pine) (MykoWeb, red_juice_tooth/profile.md line 55; CAND row 32)",
+      "where_on_object": "in duff (needle litter) under conifers", "form": "solitary to scattered, seldom connate",
+      "size_cm": null, "size_quote": "Pacific Northwest sizes MISSING (profile.md line 82; Scottish range only)",
+      "season": "Fall through mid-winter (CAND row 32)", "records": 1074,
+      "habitats": {
+        "old_growth": {"grows": "host_match", "src": "host trees only (CAND row 32)"}, "new_growth": {"grows": "host_match", "src": "host trees only"},
+        "timber_plantation": {"grows": "host_match", "src": "host trees only"}, "alder_creek": {"grows": "no_source", "src": "V47 precedent"},
+        "burn": {"grows": "no_source", "src": "none"}
+      },
+      "gaps": ["no source by stand age (W20C)", "not in species.v1"]
+    },
+    {
+      "id": "fir_cone_mushroom", "name": "Fir-cone mushroom", "latin": "Strobilurus trullisatus",
+      "kind": "ground", "substrates": ["cone"], "surfaces": ["ground", "moss"], "needs_object": "Douglas-fir cone",
+      "substrate_quote": "Rotting Douglas-fir cones only; Douglas-fir forest floor (CAND row 18)",
+      "where_on_object": "caps on hair-thin stems rising from a cone (CAND row 18); its reference photo shows four caps on one cone (fir_cone_mushroom/profile.md line 57)",
+      "form": "several caps from one cone (photo R1)",
+      "size_cm": [0.4, 1.7], "size_quote": "Tiny cap 0.4-1.7 cm (CAND row 18); 'too small to read as a demo find' (W20C)",
+      "season": "Late summer (in fog-drip areas) to mid-winter (CAND row 18)", "records": 2579,
+      "habitats": {
+        "old_growth": {"grows": "host_match", "src": "Douglas-fir forest floor (CAND row 18)"}, "new_growth": {"grows": "host_match", "src": "same"},
+        "timber_plantation": {"grows": "host_match", "src": "same"}, "alder_creek": {"grows": "no_source", "src": "V47 precedent (Douglas-fir is present in the alder preset: a [p] reading only)"},
+        "burn": {"grows": "no_source", "src": "none"}
+      },
+      "gaps": ["spots.v1 has no cone surface: a spot needs a cone object placed under it", "below 25 px at most stand distances"]
+    },
+    {
+      "id": "questionable_stropharia", "name": "Questionable stropharia", "latin": "Stropharia ambigua",
+      "kind": "ground", "substrates": ["buried_wood", "wood_chips"], "surfaces": ["ground", "substrate_bed"], "needs_object": "woody debris (a log within 1 m, or debris under the spot)",
+      "substrate_quote": "Woody debris in conifer (sometimes hardwood) forest; wood-chip beds (CAND row 21)",
+      "where_on_object": "on the ground over woody debris", "form": null,
+      "size_cm": [3, 14], "size_quote": "Slimy yellow cap 3-14 cm (CAND row 21)",
+      "season": "Fall through spring (CAND row 21)", "records": 5741,
+      "habitats": {
+        "old_growth": {"grows": "host_match", "src": "conifer forest (CAND row 21)"}, "new_growth": {"grows": "host_match", "src": "conifer forest"},
+        "timber_plantation": {"grows": "host_match", "src": "conifer forest"}, "alder_creek": {"grows": "host_match", "src": "'(sometimes hardwood)' (CAND row 21) [p]"},
+        "burn": {"grows": "no_source", "src": "none"}
+      },
+      "gaps": ["spots.v1 has no buried-wood surface: use ground spots within 1 m of a log [p]", "not in species.v1"]
+    },
+    {
+      "id": "snowbank_fairy_helmet", "name": "Snowbank fairy helmet [unverified name]", "latin": "Mycena overholtsii",
+      "kind": "cluster", "substrates": ["fallen_log", "stump"], "surfaces": ["log_top", "log_side", "stump_top", "stump_side"],
+      "substrate_quote": "Clusters on rotting conifer logs and stumps, 'particularly those with Abies'; montane conifer forest, 'near snow banks or just after snow melt'; 'Above 1,000 m' (CAND row 12)",
+      "where_on_object": "fused clumps on rotting wood", "form": "fused clumps (CAND row 12)",
+      "size_cm": [2, 6], "size_quote": "cap 2-6 cm (CAND row 12)",
+      "season": "Spring, at snowmelt (CAND row 12)", "records": 59, "elevation_m": [1000, null],
+      "habitats": {
+        "old_growth": {"grows": "unclear", "src": "needs Abies and >1,000 m; no stand preset has Abies"}, "new_growth": {"grows": "unclear", "src": "same"},
+        "timber_plantation": {"grows": "unclear", "src": "same"}, "alder_creek": {"grows": "no_source", "src": "none"}, "burn": {"grows": "no_source", "src": "none"}
+      },
+      "gaps": ["1999 handbook: 'not known from Oregon' vs MykoWeb 'common' (CAND row 12)", "stands above 1,000 m: D5S2, D5S3, D9S1, D9S2, D9S3"]
+    },
+    {
+      "id": "noble_polypore", "name": "Noble polypore", "latin": "Bridgeoporus nobilissimus",
+      "kind": "bracket", "substrates": ["tree_base", "stump"], "surfaces": ["trunk_foot", "stump_side"], "host": "noble fir (Abies procera)",
+      "substrate_quote": "Stumps and bases of live noble fir (Abies procera), possibly Pacific silver fir; 'Late successional conifer forests in the Pacific Silver fir zone' (CAND row 8)",
+      "where_on_object": null, "form": "giant perennial bracket",
+      "size_cm": [30, 140], "size_quote": "Giant perennial bracket, 30-140 cm (CAND row 8)",
+      "season": "New tissue Aug-Nov; perennial, visible all year (CAND row 8)", "records": 19, "elevation_m": [1050, 1550],
+      "habitats": {
+        "old_growth": {"grows": "no_source", "src": "noble fir is in no stand preset"}, "new_growth": {"grows": "no_source", "src": "same"},
+        "timber_plantation": {"grows": "no_source", "src": "same"}, "alder_creek": {"grows": "no_source", "src": "same"}, "burn": {"grows": "no_source", "src": "same"}
+      },
+      "gaps": ["would need a silver-fir-zone stand with noble fir (D5S3 1,377 m and D9S2/D9S3 ~1,250-1,300 m are in the elevation band)"]
+    },
+    {
+      "id": "wine_colored_pogie", "name": "Wine-colored pogie", "latin": "Rhizopogon vinicolor",
+      "kind": "underground", "substrates": ["underground"], "surfaces": [],
+      "substrate_quote": "Douglas-fir only (CAND row 37); 'collected with similar frequency in each of the age-classes' (ECO line 44, Smith 2002)",
+      "where_on_object": "under Douglas-fir duff", "form": null,
+      "size_cm": [1, 3], "size_quote": "Unverified (snippet): round underground ball 1-3 cm (CAND row 37)",
+      "season": "Not found (CAND row 37)", "records": 11,
+      "habitats": {
+        "old_growth": {"grows": "not_surface", "src": "ECO line 44"}, "new_growth": {"grows": "not_surface", "src": "ECO line 44"},
+        "timber_plantation": {"grows": "not_surface", "src": "ECO line 44"}, "alder_creek": {"grows": "no_source", "src": "none"}, "burn": {"grows": "no_source", "src": "none"}
+      },
+      "gaps": ["underground: no spot can show it; needs a dig mechanic (Luke's call)"]
+    },
+    {
+      "id": "dung_loving_birds_nest", "name": "Dung-loving bird's nest", "latin": "Cyathus stercoreus",
+      "kind": "ground", "substrates": ["dung", "wood_chips"], "surfaces": ["substrate_bed"],
+      "substrate_quote": "Dung, manured soil, wood chips, straw (CAND row 27)", "where_on_object": null, "form": null,
+      "size_cm": [1, 1], "size_quote": "nest about 1 cm high (CAND row 27)", "season": "Summer and fall (CAND row 27)", "records": 57,
+      "habitats": {"old_growth": {"grows": "no_source"}, "new_growth": {"grows": "no_source"}, "timber_plantation": {"grows": "no_source"}, "alder_creek": {"grows": "no_source"}, "burn": {"grows": "no_source"}},
+      "gaps": ["'the sources describe pasture dung, not elk or deer dung in forests' (CAND gaps)"]
+    }
+  ],
+  "no_oregon_source": {
+    "note": "In App/Models3D but not on the Cascadia shelf, or Norway / cultivated only (NORD; V52). No forest-kind call possible: no_source in all five Oregon kinds.",
+    "ids": ["bay_bolete", "beech_mushroom", "bitter_oyster", "button_mushroom", "coprinopsis_cinerea", "deceiver", "dung_cannon", "enoki", "golden_chanterelle", "indian_oyster", "littlefoot_chanterelle", "oyster_mushroom", "porcini", "saffron_milk_cap", "shaggy_ink_cap", "shiitake", "spring_fieldcap", "wine_cap"],
+    "partial": {
+      "deceiver": "Laccaria bicolor: 'Norway spruce and Douglas-fir plantations in the field' (HOST line 22; a French plantation, HOST line 68). Oregon timber plantation would be a [p] reading: unclear.",
+      "shaggy_ink_cap": "'not a forest-stand species (W35)' (NORD recorded_not_placed)",
+      "spring_fieldcap": "'in grass, compost, or on wood debris in woods and gardens' - no host tree (NORD recorded_not_placed)"
+    }
+  }
+}

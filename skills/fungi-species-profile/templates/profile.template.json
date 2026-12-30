@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "species_id": "",
+  "name": "",
+  "latin_name": "",
+  "region_taxa": "Which real taxon/taxa this game species stands for, e.g. 'Cantharellus cibarius (Nordic) and C. formosus (Cascade)'. Say which one each measurement is for in its cites.",
+  "compiled": "YYYY-MM-DD",
+  "body_shape": "",
+  "body_shape_note": "PLAN.md section 5 table: funnel | gilled | inkcap | bolete | tooth_pored | oyster_fan | shelf | odd_form. A game classification, not a fact.",
+
+  "measurements": {
+    "cap_diameter_cm":     {"min": null, "max": null, "typical": null, "cites": [], "derivation": ""},
+    "stem_length_cm":      {"min": null, "max": null, "typical": null, "cites": [], "derivation": ""},
+    "stem_width_cm":       {"min": null, "max": null, "typical": null, "cites": [], "derivation": ""},
+    "gill_spacing_per_cm": {"min": null, "max": null, "typical": null, "cites": [], "derivation": ""}
+  },
+
+  "cap":      {"shape": {"text": "", "cites": []}, "margin": {"text": "", "cites": []}, "surface": {"text": "", "cites": []}},
+  "hymenium": {"type": {"text": "", "cites": []}, "attachment": {"text": "", "cites": []}, "forking": {"text": "", "cites": []}},
+  "stem":     {"shape": {"text": "", "cites": []}, "surface": {"text": "", "cites": []}},
+  "flesh":    {"text": "", "cites": []},
+
+  "colours": [
+    {"part": "cap",      "described_as": "", "cites": [], "hex_range": [], "hex_from": []},
+    {"part": "hymenium", "described_as": "", "cites": [], "hex_range": [], "hex_from": []},
+    {"part": "stem",     "described_as": "", "cites": [], "hex_range": [], "hex_from": []}
+  ],
+
+  "ledger": [
+    {"id": "S1", "kind": "web", "source": "Author/site, title, year", "url": "https://...", "book_page": "", "quote": "verbatim words read on the page", "licence": "", "opened": "YYYY-MM-DD", "checked": ""},
+    {"id": "L1", "kind": "luke_field", "source": "Luke (field)", "url": "", "book_page": "", "quote": "Luke's own words", "licence": "Luke's own", "opened": "YYYY-MM-DD", "checked": "luke"}
+  ],
+
+  "photos": [
+    {"id": "R1", "url": "https://direct-image-url.jpg", "page_url": "https://observation-or-file-page", "licence": "CC BY 4.0", "author": "", "shows": "top | underside | side | cut | young | cluster | habitat", "use": "look_only", "file": "", "sha256": ""}
+  ],
+
+  "photos_needed": [
+    {"shot": "underside close-up, gills in focus with a ruler", "why": "no licensed photo shows gill spacing", "for": "hymenium.forking, gill_spacing_per_cm"}
+  ],
+
+  "gaps": [
+    {"field": "measurements.stem_width_cm", "reason": "no source found yet; searched X, Y", "ask_luke": true}
+  ]
+}

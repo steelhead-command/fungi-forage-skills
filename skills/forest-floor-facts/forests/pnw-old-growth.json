@@ -1,0 +1,1875 @@
+{
+ "card": 1,
+ "id": "pnw-old-growth",
+ "state": "DRAFT, NOT LOCKED",
+ "forest": {
+  "name": "Old growth, Pacific Northwest, wet type",
+  "region": "Lookout Creek, H.J. Andrews forest, western Cascades, Oregon",
+  "season": "early November",
+  "age": {
+   "typ": 400,
+   "unit": "years",
+   "flag": "measured",
+   "src": "B",
+   "at": "part 3, first lines, from the board's STANDS.md",
+   "note": "about"
+  },
+  "height_above_sea": {
+   "typ": 777,
+   "unit": "m",
+   "flag": "measured",
+   "src": "B",
+   "at": "part 3, first lines"
+  }
+ },
+ "for_luke": [
+  "This is your old forest at Lookout Creek in Oregon. It is about {forest.age} old.",
+  "On every hectare stand {trees.douglas-fir.per_hectare|n} Douglas-firs, {trees.western-hemlock.per_hectare|n} hemlocks and {trees.western-redcedar.per_hectare|n} redcedars.",
+  "Needles cover nearly all of the ground: {layers.needle_cover}, about {layers.needle_depth} deep.",
+  "Moss covers about {layers.moss_cover} of it in our game.",
+  "Thin sticks lie everywhere: laid end to end, {nature.sticks_thin|n} metres of them on one square metre.",
+  "Nobody has counted the Douglas-fir cones there. One park photo shows {pieces.douglas-fir-cone.count_nature|n} on a square metre. We lay {pieces.douglas-fir-cone.count_laid|n} on a square metre.",
+  "Hemlock cones are small, {pieces.hemlock-cone.length} long. We lay {pieces.hemlock-cone.count_laid|n} on a square metre.",
+  "Bark breaks off the big firs. We lay {pieces.bark-flake.count_laid|n} flakes on a square metre, and {pieces.bark-flake.near_trunk.count|n} right at an old fir.",
+  "Rotten wood lies only by the logs: we lay {pieces.rotten-wood.count_laid|n} on a square metre there.",
+  "Dead maple leaves and fern fronds come in few and brown (V668). No pale round things, and nothing that looks like a mushroom."
+ ],
+ "sources": {
+  "ours": {
+   "what": "Our own choice",
+   "where": "this card",
+   "read": "nothing to read: the reason stands with the number"
+  },
+  "plan": {
+   "what": "The one plan for the first patch, which settled all clashes",
+   "where": "B/PLAN-W1269.md",
+   "read": "opened"
+  },
+  "B": {
+   "what": "Research B: which things lie on these floors",
+   "where": "B/RESEARCH-W1269-B.md",
+   "read": "opened; its own sources are listed in its part 9"
+  },
+  "sweep": {
+   "what": "The wide comb",
+   "where": "B/RESEARCH-W1269-SWEEP.md",
+   "read": "opened"
+  },
+  "sonh": {
+   "what": "Natural Fuels Photo Series, Douglas-fir and hemlock sites, raw tables",
+   "where": "https://depts.washington.edu/nwfire/dps/data/SONH_text.zip",
+   "read": "opened, raw tables counted again on 26 Dec 2026"
+  },
+  "fccs": {
+   "what": "Fuelbed cards of the US Forest Service, card 2",
+   "where": "https://github.com/USEPA/piletool/tree/main/density/fft",
+   "read": "second hand, through the wide comb 6.1"
+  },
+  "grier": {
+   "what": "Grier and Logan 1977, litter falling in the Andrews forest",
+   "where": "https://andrewsforest.oregonstate.edu/pubs/pdf/pub1847.pdf",
+   "read": "second hand, through B part 3"
+  },
+  "abee": {
+   "what": "Abee 1973, six stands of 450 years in the Andrews forest",
+   "where": "https://andrewsforest.oregonstate.edu/pubs/pdf/pub1661.pdf",
+   "read": "second hand, through B part 3"
+  },
+  "christy": {
+   "what": "Christy and Mack 1984, seedlings on logs, Reference Stand 7",
+   "where": "https://andrewsforest.oregonstate.edu/pubs/pdf/pub1714.pdf",
+   "read": "second hand, through B part 3"
+  },
+  "silvics": {
+   "what": "Silvics of North America, volume 1",
+   "where": "https://archive.org/details/Silvics",
+   "read": "second hand, through B part 3"
+  },
+  "park": {
+   "what": "Photo of a needle floor with cones, Mount Rainier, National Park Service, 28 Sep 2022",
+   "where": "https://commons.wikimedia.org/wiki/File:Vine_Maple_in_Longmire_%28275a28cd-a281-4f72-a750-357a473b3f7f%29.jpg",
+   "read": "second hand, counted by B"
+  },
+  "gym-fir": {
+   "what": "Gymnosperm Database, Douglas-fir",
+   "where": "https://www.conifers.org/pi/Pseudotsuga_menziesii.php",
+   "read": "second hand, through the wide comb 6.4"
+  },
+  "gym-hem": {
+   "what": "Gymnosperm Database, western hemlock",
+   "where": "https://www.conifers.org/pi/Tsuga_heterophylla.php",
+   "read": "second hand, through the wide comb 6.4"
+  },
+  "baltic": {
+   "what": "Baltic Forestry 2021, scales of Douglas-fir cones",
+   "where": "https://doi.org/10.46490/bf498",
+   "read": "second hand, one helper only, through the wide comb 6.4"
+  }
+ },
+ "trees": [
+  {
+   "id": "douglas-fir",
+   "name": "Douglas-fir",
+   "latin": "Pseudotsuga menziesii",
+   "mesh_code": "PSME",
+   "per_hectare": {
+    "typ": 39,
+    "unit": "per hectare",
+    "flag": "measured",
+    "src": "B",
+    "at": "part 3, first lines"
+   },
+   "height": {
+    "low": 56,
+    "high": 83,
+    "unit": "m",
+    "flag": "measured",
+    "src": "plan",
+    "at": "4.1 and part 3, trees round the first patch",
+    "note": "big ones in the game file"
+   },
+   "drops": [
+    "thick-twig",
+    "long-stick",
+    "douglas-fir-cone",
+    "bark-flake",
+    "needle-clump"
+   ]
+  },
+  {
+   "id": "western-hemlock",
+   "name": "Western hemlock",
+   "latin": "Tsuga heterophylla",
+   "mesh_code": "TSHE",
+   "per_hectare": {
+    "typ": 212,
+    "unit": "per hectare",
+    "flag": "measured",
+    "src": "B",
+    "at": "part 3, first lines"
+   },
+   "height": {
+    "typ": 26,
+    "unit": "m",
+    "flag": "measured",
+    "src": "B",
+    "at": "part 1, first lines",
+    "note": "one tree only: the nearest to the first patch"
+   },
+   "drops": [
+    "thick-twig",
+    "thin-twig",
+    "long-stick",
+    "hemlock-cone"
+   ]
+  },
+  {
+   "id": "western-redcedar",
+   "name": "Western redcedar",
+   "latin": "Thuja plicata",
+   "mesh_code": "THPL",
+   "per_hectare": {
+    "typ": 121,
+    "unit": "per hectare",
+    "flag": "measured",
+    "src": "B",
+    "at": "part 3, first lines"
+   },
+   "height": {
+    "unit": "m",
+    "flag": "not found",
+    "looked": "B, plan",
+    "until_then": "not needed: nothing from it is laid in the first patch"
+   },
+   "drops": []
+  }
+ ],
+ "layers": {
+  "needle_cover": {
+   "low": 60,
+   "typ": 96,
+   "high": 100,
+   "unit": "%",
+   "flag": "measured",
+   "src": "sonh",
+   "at": "ground table, conifer litter, eleven Douglas-fir and hemlock sites, SONH 01 to 11"
+  },
+  "needle_depth": {
+   "low": 0.8,
+   "typ": 1.0,
+   "high": 1.8,
+   "unit": "cm",
+   "flag": "measured",
+   "src": "sonh",
+   "at": "ground table, conifer litter, eleven Douglas-fir and hemlock sites, SONH 01 to 11"
+  },
+  "moss_cover": {
+   "typ": 50,
+   "unit": "%",
+   "flag": "estimated",
+   "src": "B",
+   "at": "part 3, moss",
+   "basis": "the share in our own game files, partly a guess; the US fuelbed card says 15 %",
+   "note": "two sources clash. The game's own floor wins, because the pieces lie on it"
+  },
+  "moss_depth": {
+   "typ": 1.3,
+   "unit": "cm",
+   "flag": "estimated",
+   "src": "fccs",
+   "at": "card 2",
+   "basis": "an expert's card, not a count"
+  },
+  "lichen_cover": {
+   "typ": 3,
+   "unit": "%",
+   "flag": "estimated",
+   "src": "fccs",
+   "at": "card 2",
+   "basis": "an expert's card, not a count"
+  },
+  "soft_layer_depth": {
+   "low": 4.1,
+   "typ": 7.1,
+   "high": 18.5,
+   "unit": "cm",
+   "flag": "measured",
+   "src": "sonh",
+   "at": "ground table, duff, eleven Douglas-fir and hemlock sites, SONH 01 to 11"
+  },
+  "rotten_wood_in_soil": {
+   "low": 0,
+   "typ": 8,
+   "high": 40,
+   "unit": "%",
+   "flag": "measured",
+   "src": "sonh",
+   "at": "ground table, wood rot, eleven Douglas-fir and hemlock sites, SONH 01 to 11"
+  },
+  "bare_soil": {
+   "unit": "%",
+   "flag": "not found",
+   "looked": "SONH tables, B, wide comb",
+   "until_then": "lay none"
+  }
+ },
+ "nature": {
+  "sticks_thin": {
+   "low": 16.2,
+   "typ": 32.4,
+   "high": 48.7,
+   "unit": "m per m2",
+   "flag": "estimated",
+   "src": "sonh",
+   "at": "woody table, up to 0.25 inch, eleven Douglas-fir and hemlock sites, SONH 01 to 11",
+   "basis": "own sum from the raw tables with the fuel handbook's formula",
+   "note": "the wide comb says 27: that is the middle of all 19 sites, dry ones too"
+  },
+  "sticks_middle": {
+   "low": 1.7,
+   "typ": 4.0,
+   "high": 6.8,
+   "unit": "m per m2",
+   "flag": "estimated",
+   "src": "sonh",
+   "at": "woody table, 0.26 to 1 inch, eleven Douglas-fir and hemlock sites, SONH 01 to 11",
+   "basis": "own sum from the raw tables with the fuel handbook's formula"
+  },
+  "sticks_thick": {
+   "low": 0.3,
+   "typ": 0.9,
+   "high": 1.2,
+   "unit": "m per m2",
+   "flag": "estimated",
+   "src": "sonh",
+   "at": "woody table, 1.1 to 3 inch, eleven Douglas-fir and hemlock sites, SONH 01 to 11",
+   "basis": "own sum from the raw tables with the fuel handbook's formula"
+  },
+  "logs_8_to_23_cm": {
+   "low": 1.1,
+   "typ": 3.9,
+   "high": 8.8,
+   "unit": "per 100 m2",
+   "flag": "measured",
+   "src": "sonh",
+   "at": "woody table, 3.1 to 9 inch, sound and rotten, eleven Douglas-fir and hemlock sites, SONH 01 to 11",
+   "note": "plain average 4.2"
+  },
+  "logs_23_to_51_cm": {
+   "low": 0.6,
+   "typ": 2.1,
+   "high": 5.1,
+   "unit": "per 100 m2",
+   "flag": "measured",
+   "src": "sonh",
+   "at": "woody table, 9.1 to 20 inch, eleven Douglas-fir and hemlock sites, SONH 01 to 11",
+   "note": "plain average 2.9"
+  },
+  "logs_51_to_102_cm": {
+   "low": 0,
+   "typ": 0.6,
+   "high": 3.0,
+   "unit": "per 100 m2",
+   "flag": "measured",
+   "src": "sonh",
+   "at": "woody table, 20.1 to 40 inch, eleven Douglas-fir and hemlock sites, SONH 01 to 11",
+   "note": "plain average 1.0"
+  },
+  "logs_over_102_cm": {
+   "low": 0,
+   "typ": 0,
+   "high": 0.6,
+   "unit": "per 100 m2",
+   "flag": "measured",
+   "src": "sonh",
+   "at": "woody table, over 40 inch, eleven Douglas-fir and hemlock sites, SONH 01 to 11"
+  },
+  "stones": {
+   "unit": "per 100 m2",
+   "flag": "not found",
+   "looked": "B part 3; our game file's 2 to 3 % is a guess",
+   "until_then": "lay none"
+  }
+ },
+ "fall": {
+  "twigs": {
+   "low": 65,
+   "high": 150,
+   "unit": "g per m2 per year",
+   "flag": "measured",
+   "src": [
+    "grier",
+    "abee"
+   ],
+   "at": "B part 3, twigs: 650 and 1,500 kg a hectare"
+  },
+  "cones": {
+   "low": 67,
+   "high": 81,
+   "unit": "g per m2 per year",
+   "flag": "measured",
+   "src": "grier",
+   "at": "B part 3, cones and the like: 670 to 807 kg a hectare"
+  },
+  "bark": {
+   "typ": 48,
+   "unit": "g per m2 per year",
+   "flag": "measured",
+   "src": "abee",
+   "at": "B part 3, bark: 478 kg a hectare",
+   "note": "it comes in rare, big pieces"
+  },
+  "needles": {
+   "low": 202,
+   "high": 278,
+   "unit": "g per m2 per year",
+   "flag": "measured",
+   "src": [
+    "grier",
+    "abee"
+   ],
+   "at": "B part 3, needles: 2,020 to 2,781 kg a hectare"
+  }
+ },
+ "pieces": [
+  {
+   "id": "thick-twig",
+   "name": "Thick twig, wet or bare",
+   "recipe": "twig",
+   "recipe_state": "built",
+   "from_trees": [
+    "douglas-fir",
+    "western-hemlock"
+   ],
+   "laid": true,
+   "length": {
+    "low": 8,
+    "typ": 17,
+    "high": 29,
+    "unit": "cm",
+    "flag": "estimated",
+    "src": [
+     "plan",
+     "B"
+    ],
+    "at": "plan 2.2; B part 1",
+    "basis": "read by eye off one of Luke's photos"
+   },
+   "thickness": {
+    "low": 3,
+    "typ": 5.5,
+    "high": 8,
+    "unit": "mm",
+    "flag": "estimated",
+    "src": [
+     "plan",
+     "B"
+    ],
+    "at": "plan 2.2 and 2.4",
+    "basis": "read by eye off one of Luke's photos"
+   },
+   "count_nature": {
+    "low": 10,
+    "high": 14,
+    "unit": "per m2",
+    "flag": "measured",
+    "src": "B",
+    "at": "part 3, twigs",
+    "note": "by eye on one photo, only those over 10 cm long"
+   },
+   "count_laid": {
+    "typ": 15,
+    "unit": "per m2",
+    "flag": "guessed",
+    "src": [
+     "plan",
+     "B"
+    ],
+    "at": "plan 2.2; B part 1",
+    "basis": "a little over the photo's count, because short ones count too"
+   },
+   "spread": [
+    {
+     "tree": "douglas-fir",
+     "between": "half",
+     "full": {
+      "typ": 6,
+      "unit": "m",
+      "flag": "guessed",
+      "src": "plan",
+      "at": "4.1, table of trees",
+      "basis": "the crown's own reach in the builder's file (fir 6 m, hemlock 4.5 m); nobody measured how far things fall"
+     },
+     "none": {
+      "typ": 10,
+      "unit": "m",
+      "flag": "guessed",
+      "src": "plan",
+      "at": "4.1, table of trees",
+      "basis": "the crown's own reach in the builder's file (fir 6 m, hemlock 4.5 m); nobody measured how far things fall"
+     }
+    },
+    {
+     "tree": "western-hemlock",
+     "between": "nothing",
+     "full": {
+      "typ": 4.5,
+      "unit": "m",
+      "flag": "guessed",
+      "src": "plan",
+      "at": "4.1, table of trees",
+      "basis": "the crown's own reach in the builder's file (fir 6 m, hemlock 4.5 m); nobody measured how far things fall"
+     },
+     "none": {
+      "typ": 4.5,
+      "unit": "m",
+      "flag": "guessed",
+      "src": "plan",
+      "at": "4.1, table of trees",
+      "basis": "the crown's own reach in the builder's file (fir 6 m, hemlock 4.5 m); nobody measured how far things fall"
+     }
+    }
+   ],
+   "sunk": {
+    "typ": 15,
+    "unit": "%",
+    "flag": "guessed",
+    "src": "plan",
+    "at": "2.7",
+    "basis": "at least this much of its thickness in the ground"
+   },
+   "colours": {
+    "wet": {
+     "rgb": [
+      55,
+      49,
+      44
+     ],
+     "typ": 50,
+     "unit": "of 255",
+     "flag": "estimated",
+     "src": [
+      "plan",
+      "B"
+     ],
+     "at": "plan 2.4; B part 3, colours",
+     "off": "photo-D9B79A1D",
+     "basis": "hue set by eye after this photo. The level is B's, off another photo of his that was only looked at (9FB80808)"
+    },
+    "bare": {
+     "rgb": [
+      183,
+      155,
+      127
+     ],
+     "typ": 160,
+     "unit": "of 255",
+     "flag": "estimated",
+     "src": [
+      "plan",
+      "B"
+     ],
+     "at": "plan 2.4; B part 3, colours",
+     "off": "photo-D9B79A1D",
+     "basis": "hue set by eye after this photo. The level is B's, off another photo of his that was only looked at (9FB80808)"
+    }
+   },
+   "detail": {
+    "bare_ones": {
+     "typ": 50,
+     "unit": "%",
+     "flag": "guessed",
+     "src": "plan",
+     "at": "2.2: half a, half b",
+     "basis": "both lie side by side on Luke's photo"
+    }
+   },
+   "made_from": [
+    "photo-D9B79A1D",
+    "scan-dry-branches"
+   ],
+   "recipe_note": "27 Dec 2026, B/RESULT-W1269.md and B/RESULT-W1269-WOOD.md; in version 12"
+  },
+  {
+   "id": "thin-twig",
+   "name": "Thin hemlock twig",
+   "recipe": "twig",
+   "recipe_state": "built",
+   "from_trees": [
+    "western-hemlock"
+   ],
+   "laid": true,
+   "length": {
+    "low": 5,
+    "typ": 8,
+    "high": 12,
+    "unit": "cm",
+    "flag": "estimated",
+    "src": [
+     "plan",
+     "B"
+    ],
+    "at": "plan 2.2 and 2.4",
+    "basis": "read by eye off one of Luke's photos"
+   },
+   "thickness": {
+    "low": 1,
+    "typ": 2,
+    "high": 3,
+    "unit": "mm",
+    "flag": "estimated",
+    "src": [
+     "plan",
+     "B"
+    ],
+    "at": "plan 2.2 and 2.4",
+    "basis": "read by eye off one of Luke's photos"
+   },
+   "count_nature": {
+    "unit": "per m2",
+    "flag": "not found",
+    "looked": "B part 3, wide comb 6.2",
+    "until_then": "use the metres of thin stick in 'nature'"
+   },
+   "count_laid": {
+    "typ": 5,
+    "unit": "per m2",
+    "flag": "guessed",
+    "src": [
+     "plan",
+     "B"
+    ],
+    "at": "plan 2.2; B part 1",
+    "basis": "far fewer than the metres of stick allow: most of those lie hidden in the needles"
+   },
+   "spread": [
+    {
+     "tree": "western-hemlock",
+     "between": "fewer and fewer",
+     "full": {
+      "typ": 4.5,
+      "unit": "m",
+      "flag": "guessed",
+      "src": "plan",
+      "at": "4.1, table of trees",
+      "basis": "the crown's own reach in the builder's file (fir 6 m, hemlock 4.5 m); nobody measured how far things fall"
+     },
+     "none": {
+      "typ": 6,
+      "unit": "m",
+      "flag": "guessed",
+      "src": "plan",
+      "at": "4.1, table of trees",
+      "basis": "the crown's own reach in the builder's file (fir 6 m, hemlock 4.5 m); nobody measured how far things fall"
+     }
+    }
+   ],
+   "sunk": {
+    "typ": 15,
+    "unit": "%",
+    "flag": "guessed",
+    "src": "plan",
+    "at": "2.7",
+    "basis": "as the thick twig"
+   },
+   "colours": {
+    "wet": {
+     "rgb": [
+      55,
+      49,
+      44
+     ],
+     "typ": 50,
+     "unit": "of 255",
+     "flag": "estimated",
+     "src": [
+      "plan",
+      "B"
+     ],
+     "at": "plan 2.4; B part 3, colours",
+     "off": "photo-D9B79A1D",
+     "basis": "hue set by eye after this photo. The level is B's, off another photo of his that was only looked at (9FB80808)"
+    },
+    "bare": {
+     "rgb": [
+      183,
+      155,
+      127
+     ],
+     "typ": 160,
+     "unit": "of 255",
+     "flag": "estimated",
+     "src": [
+      "plan",
+      "B"
+     ],
+     "at": "plan 2.4; B part 3, colours",
+     "off": "photo-D9B79A1D",
+     "basis": "hue set by eye after this photo. The level is B's, off another photo of his that was only looked at (9FB80808)"
+    }
+   },
+   "detail": {
+    "bare_ones": {
+     "typ": 50,
+     "unit": "%",
+     "flag": "guessed",
+     "src": "plan",
+     "at": "2.2: half a, half b",
+     "basis": "both lie side by side on Luke's photo"
+    }
+   },
+   "made_from": [
+    "photo-D9B79A1D",
+    "scan-dry-branches"
+   ],
+   "recipe_note": "27 Dec 2026, as the thick twig"
+  },
+  {
+   "id": "long-stick",
+   "name": "Long stick",
+   "recipe": "stick",
+   "recipe_state": "built",
+   "from_trees": [
+    "douglas-fir",
+    "western-hemlock"
+   ],
+   "laid": true,
+   "length": {
+    "low": 40,
+    "typ": 80,
+    "high": 120,
+    "unit": "cm",
+    "flag": "guessed",
+    "src": [
+     "plan",
+     "B"
+    ],
+    "at": "plan 2.2",
+    "basis": "B's choice; no count found"
+   },
+   "thickness": {
+    "low": 10,
+    "typ": 17,
+    "high": 25,
+    "unit": "mm",
+    "flag": "guessed",
+    "src": [
+     "plan",
+     "B"
+    ],
+    "at": "plan 2.2",
+    "basis": "the middle class of the fuel handbook, 6 to 25 mm"
+   },
+   "count_nature": {
+    "unit": "per m2",
+    "flag": "not found",
+    "looked": "B part 3, wide comb 6.2",
+    "until_then": "use the metres of middle stick in 'nature'"
+   },
+   "count_laid": {
+    "typ": 0.5,
+    "unit": "per m2",
+    "flag": "guessed",
+    "src": [
+     "plan",
+     "B"
+    ],
+    "at": "plan 2.2; B part 1",
+    "basis": "0.4 m of stick a square metre, a tenth of what nature has: more would hide the floor"
+   },
+   "spread": [
+    {
+     "tree": "douglas-fir",
+     "between": "half",
+     "full": {
+      "typ": 6,
+      "unit": "m",
+      "flag": "guessed",
+      "src": "plan",
+      "at": "4.1, table of trees",
+      "basis": "the crown's own reach in the builder's file (fir 6 m, hemlock 4.5 m); nobody measured how far things fall"
+     },
+     "none": {
+      "typ": 10,
+      "unit": "m",
+      "flag": "guessed",
+      "src": "plan",
+      "at": "4.1, table of trees",
+      "basis": "the crown's own reach in the builder's file (fir 6 m, hemlock 4.5 m); nobody measured how far things fall"
+     }
+    },
+    {
+     "tree": "western-hemlock",
+     "between": "nothing",
+     "full": {
+      "typ": 4.5,
+      "unit": "m",
+      "flag": "guessed",
+      "src": "plan",
+      "at": "4.1, table of trees",
+      "basis": "the crown's own reach in the builder's file (fir 6 m, hemlock 4.5 m); nobody measured how far things fall"
+     },
+     "none": {
+      "typ": 4.5,
+      "unit": "m",
+      "flag": "guessed",
+      "src": "plan",
+      "at": "4.1, table of trees",
+      "basis": "the crown's own reach in the builder's file (fir 6 m, hemlock 4.5 m); nobody measured how far things fall"
+     }
+    }
+   ],
+   "sunk": {
+    "typ": 15,
+    "unit": "%",
+    "flag": "guessed",
+    "src": "plan",
+    "at": "2.7",
+    "basis": "as the thick twig"
+   },
+   "colours": {
+    "grey": {
+     "rgb": [
+      132,
+      124,
+      112
+     ],
+     "typ": 125,
+     "unit": "of 255",
+     "flag": "guessed",
+     "src": "ours",
+     "at": "plan 2.4, target colours",
+     "off": "own",
+     "basis": "the scan gives the grain (V629), not this colour. It has the tint of the scan's grey strip, made lighter to the light level research B gives"
+    }
+   },
+   "detail": {},
+   "made_from": [
+    "scan-dry-branches"
+   ],
+   "recipe_note": "27 Dec 2026, made by the laying tool; B/RESULT-W1269.md"
+  },
+  {
+   "id": "douglas-fir-cone",
+   "name": "Douglas-fir cone",
+   "recipe": "cone",
+   "recipe_state": "built",
+   "from_trees": [
+    "douglas-fir"
+   ],
+   "laid": true,
+   "length": {
+    "low": 6,
+    "typ": 7.6,
+    "high": 9.5,
+    "unit": "cm",
+    "flag": "measured",
+    "src": [
+     "gym-fir",
+     "plan"
+    ],
+    "at": "species page: 4 to 10 cm; plan 2.2 takes the middle of it"
+   },
+   "thickness": {
+    "low": 3,
+    "typ": 3.3,
+    "high": 3.5,
+    "unit": "cm",
+    "flag": "measured",
+    "src": [
+     "gym-fir",
+     "plan"
+    ],
+    "at": "species page: 3 to 3.5 cm; plan 2.4"
+   },
+   "count_nature": {
+    "low": 5,
+    "high": 10,
+    "unit": "per m2",
+    "flag": "stand-in",
+    "src": "park",
+    "at": "about 45 cones on roughly 6 m2, counted by B",
+    "from": "one park photo at Mount Rainier; which tree they come from is not certain"
+   },
+   "count_laid": {
+    "typ": 5.5,
+    "unit": "per m2",
+    "flag": "guessed",
+    "src": [
+     "plan",
+     "B"
+    ],
+    "at": "plan 2.2; B part 1",
+    "basis": "under the park photo, because people keep that spot; at most 11 to 13 fall in a year"
+   },
+   "spread": [
+    {
+     "tree": "douglas-fir",
+     "between": "nothing",
+     "full": {
+      "typ": 10,
+      "unit": "m",
+      "flag": "guessed",
+      "src": "plan",
+      "at": "4.1, table of trees",
+      "basis": "these firs are 56 to 83 m tall, so things fall wide; B's guess"
+     },
+     "none": {
+      "typ": 10,
+      "unit": "m",
+      "flag": "guessed",
+      "src": "plan",
+      "at": "4.1, table of trees",
+      "basis": "these firs are 56 to 83 m tall, so things fall wide; B's guess"
+     }
+    }
+   ],
+   "sunk": {
+    "typ": 20,
+    "unit": "%",
+    "flag": "guessed",
+    "src": "plan",
+    "at": "2.7",
+    "basis": "worked out by C from today's cones, which sit half deep"
+   },
+   "sunk_old": {
+    "typ": 50,
+    "unit": "%",
+    "flag": "guessed",
+    "src": "plan",
+    "at": "2.7",
+    "basis": "B: old ones lie half buried"
+   },
+   "colours": {
+    "scales": {
+     "rgb": [
+      167,
+      149,
+      128
+     ],
+     "typ": 152,
+     "unit": "of 255",
+     "flag": "estimated",
+     "src": [
+      "plan"
+     ],
+     "at": "2.4, target colours",
+     "off": "photo-fir-cone",
+     "basis": "set by eye after this photo, with the needle floor at 137"
+    },
+    "tongues": {
+     "rgb": [
+      206,
+      161,
+      129
+     ],
+     "typ": 170,
+     "unit": "of 255",
+     "flag": "estimated",
+     "src": [
+      "plan"
+     ],
+     "at": "2.4, target colours",
+     "off": "photo-fir-cone",
+     "basis": "set by eye after this photo, with the needle floor at 137"
+    },
+    "gaps": {
+     "rgb": [
+      72,
+      57,
+      47
+     ],
+     "typ": 60,
+     "unit": "of 255",
+     "flag": "estimated",
+     "src": [
+      "plan"
+     ],
+     "at": "2.4, target colours",
+     "off": "photo-fir-cone",
+     "basis": "set by eye after this photo, with the needle floor at 137"
+    },
+    "old scales": {
+     "rgb": [
+      114,
+      104,
+      91
+     ],
+     "typ": 105,
+     "unit": "of 255",
+     "flag": "estimated",
+     "src": [
+      "plan"
+     ],
+     "at": "2.4, target colours",
+     "off": "photo-fir-cone",
+     "basis": "set by eye after this photo, with the needle floor at 137"
+    },
+    "old stumps": {
+     "rgb": [
+      133,
+      115,
+      99
+     ],
+     "typ": 118,
+     "unit": "of 255",
+     "flag": "estimated",
+     "src": [
+      "plan"
+     ],
+     "at": "2.4, target colours",
+     "off": "photo-fir-cone",
+     "basis": "set by eye after this photo, with the needle floor at 137"
+    }
+   },
+   "detail": {
+    "old_ones": {
+     "typ": 50,
+     "unit": "%",
+     "flag": "guessed",
+     "src": "plan",
+     "at": "2.2: half open, half worn",
+     "basis": "B: half gone only after 10 to 25 years, so old ones pile up; at least half"
+    },
+    "scales": {
+     "low": 37,
+     "typ": 41,
+     "high": 48,
+     "unit": "pieces",
+     "flag": "measured",
+     "src": "baltic",
+     "at": "average of three batches",
+     "note": "the plan's cone has 48: at 7.6 cm it is longer than those, so it takes the top of the range"
+    },
+    "scale_length": {
+     "typ": 19,
+     "unit": "mm",
+     "flag": "guessed",
+     "src": "plan",
+     "at": "2.4",
+     "basis": "measured by eye on the free photo"
+    },
+    "scale_width": {
+     "typ": 17,
+     "unit": "mm",
+     "flag": "guessed",
+     "src": "plan",
+     "at": "2.4",
+     "basis": "measured by eye on the free photo"
+    },
+    "tongue_past_scale": {
+     "low": 4,
+     "high": 7,
+     "unit": "mm",
+     "flag": "estimated",
+     "src": "plan",
+     "at": "2.4",
+     "basis": "read off the free photo"
+    }
+   },
+   "made_from": [
+    "photo-fir-cone"
+   ],
+   "recipe_note": "27 Dec 2026, B/RESULT-W1269-CONES.md; Luke liked the floor (V640)"
+  },
+  {
+   "id": "hemlock-cone",
+   "name": "Hemlock cone",
+   "recipe": "cone",
+   "recipe_state": "built",
+   "from_trees": [
+    "western-hemlock"
+   ],
+   "laid": true,
+   "length": {
+    "low": 1.6,
+    "typ": 2.1,
+    "high": 2.5,
+    "unit": "cm",
+    "flag": "measured",
+    "src": [
+     "gym-hem",
+     "plan"
+    ],
+    "at": "species page: 1.5 to 2.5 cm; plan 2.2"
+   },
+   "thickness": {
+    "low": 1.1,
+    "high": 1.8,
+    "unit": "cm",
+    "flag": "estimated",
+    "src": "plan",
+    "at": "2.4",
+    "basis": "half closed and open. The open cone on the free photo is 0.9 times as wide as long, read by eye"
+   },
+   "count_nature": {
+    "low": 50,
+    "high": 66,
+    "unit": "per m2",
+    "flag": "estimated",
+    "src": "silvics",
+    "at": "B part 3, hemlock cone",
+    "basis": "B's sum from seeds: a good year in a pure hemlock stand of 100 years. Ours is mixed, so fewer"
+   },
+   "count_laid": {
+    "typ": 9,
+    "unit": "per m2",
+    "flag": "guessed",
+    "src": [
+     "plan",
+     "B"
+    ],
+    "at": "plan 2.2; B part 1",
+    "basis": "far under a good year, because old ones rot into the needles"
+   },
+   "spread": [
+    {
+     "tree": "western-hemlock",
+     "between": "fewer and fewer",
+     "full": {
+      "typ": 4.5,
+      "unit": "m",
+      "flag": "guessed",
+      "src": "plan",
+      "at": "4.1, table of trees",
+      "basis": "the crown's own reach in the builder's file (fir 6 m, hemlock 4.5 m); nobody measured how far things fall"
+     },
+     "none": {
+      "typ": 6,
+      "unit": "m",
+      "flag": "guessed",
+      "src": "plan",
+      "at": "4.1, table of trees",
+      "basis": "the crown's own reach in the builder's file (fir 6 m, hemlock 4.5 m); nobody measured how far things fall"
+     }
+    }
+   ],
+   "sunk": {
+    "low": 10,
+    "high": 20,
+    "unit": "%",
+    "flag": "guessed",
+    "src": "plan",
+    "at": "2.7",
+    "basis": "light things lie on top"
+   },
+   "colours": {
+    "scales": {
+     "rgb": [
+      146,
+      114,
+      87
+     ],
+     "typ": 120,
+     "unit": "of 255",
+     "flag": "estimated",
+     "src": [
+      "plan"
+     ],
+     "at": "2.4, target colours",
+     "off": "photo-hemlock-cone",
+     "basis": "set by eye after this photo, with the needle floor at 137"
+    }
+   },
+   "detail": {
+    "half_closed_ones": {
+     "typ": 50,
+     "unit": "%",
+     "flag": "guessed",
+     "src": "plan",
+     "at": "2.2: half open, half half closed",
+     "basis": "cones close when wet"
+    },
+    "scales": {
+     "typ": 23,
+     "unit": "pieces",
+     "flag": "measured",
+     "src": "gym-hem",
+     "at": "species page, about"
+    },
+    "scale_length": {
+     "low": 8,
+     "high": 15,
+     "unit": "mm",
+     "flag": "measured",
+     "src": "gym-hem",
+     "at": "species page"
+    },
+    "scale_width": {
+     "low": 6,
+     "high": 10,
+     "unit": "mm",
+     "flag": "measured",
+     "src": "gym-hem",
+     "at": "species page"
+    }
+   },
+   "made_from": [
+    "photo-hemlock-cone"
+   ],
+   "recipe_note": "27 Dec 2026, B/RESULT-W1269-CONES.md"
+  },
+  {
+   "id": "bark-flake",
+   "name": "Flake of Douglas-fir bark",
+   "recipe": "flake",
+   "recipe_state": "built",
+   "from_trees": [
+    "douglas-fir"
+   ],
+   "laid": true,
+   "length": {
+    "low": 3,
+    "typ": 6,
+    "high": 8,
+    "unit": "cm",
+    "flag": "guessed",
+    "src": "B",
+    "at": "part 1",
+    "basis": "no source gives a size"
+   },
+   "thickness": {
+    "low": 2,
+    "typ": 3.5,
+    "high": 5,
+    "unit": "mm",
+    "flag": "guessed",
+    "src": "B",
+    "at": "part 1",
+    "basis": "no source gives a size"
+   },
+   "count_nature": {
+    "unit": "per m2",
+    "flag": "not found",
+    "looked": "B part 3: only a weight, 478 kg a hectare a year",
+    "until_then": "lay B's guess"
+   },
+   "count_laid": {
+    "typ": 6,
+    "unit": "per m2",
+    "flag": "guessed",
+    "src": [
+     "plan",
+     "B"
+    ],
+    "at": "plan 2.2; B part 1",
+    "basis": "B's choice, held against the falling weight"
+   },
+   "near_trunk": {
+    "tree": "douglas-fir",
+    "trees_over": {
+     "typ": 40,
+     "unit": "m",
+     "flag": "guessed",
+     "src": "plan",
+     "at": "2.2",
+     "basis": "an old fir: those here are 56 to 83 m high, the hemlocks about 26 m"
+    },
+    "within": {
+     "typ": 1,
+     "unit": "m",
+     "flag": "guessed",
+     "src": "plan",
+     "at": "2.2",
+     "basis": "bark falls at the foot"
+    },
+    "count": {
+     "typ": 22,
+     "unit": "per m2",
+     "flag": "guessed",
+     "src": "plan",
+     "at": "2.2",
+     "basis": "about twice the usual amount; bark falls at the foot"
+    }
+   },
+   "spread": [
+    {
+     "tree": "douglas-fir",
+     "between": "half",
+     "full": {
+      "typ": 6,
+      "unit": "m",
+      "flag": "guessed",
+      "src": "plan",
+      "at": "4.1, table of trees",
+      "basis": "the crown's own reach in the builder's file (fir 6 m, hemlock 4.5 m); nobody measured how far things fall"
+     },
+     "none": {
+      "typ": 10,
+      "unit": "m",
+      "flag": "guessed",
+      "src": "plan",
+      "at": "4.1, table of trees",
+      "basis": "the crown's own reach in the builder's file (fir 6 m, hemlock 4.5 m); nobody measured how far things fall"
+     }
+    }
+   ],
+   "sunk": {
+    "low": 10,
+    "high": 20,
+    "unit": "%",
+    "flag": "guessed",
+    "src": "plan",
+    "at": "2.7",
+    "basis": "light things lie on top"
+   },
+   "colours": {
+    "outside": {
+     "rgb": [
+      147,
+      133,
+      115
+     ],
+     "typ": 135,
+     "unit": "of 255",
+     "flag": "estimated",
+     "src": [
+      "plan"
+     ],
+     "at": "2.4, target colours",
+     "off": "photo-F26C990B",
+     "basis": "set by eye after this photo, with the needle floor at 137"
+    },
+    "inside": {
+     "rgb": [
+      145,
+      107,
+      79
+     ],
+     "typ": 115,
+     "unit": "of 255",
+     "flag": "estimated",
+     "src": [
+      "plan"
+     ],
+     "at": "2.4, target colours",
+     "off": "photo-F26C990B",
+     "basis": "set by eye after this photo, with the needle floor at 137"
+    }
+   },
+   "detail": {},
+   "made_from": [
+    "photo-F26C990B"
+   ],
+   "count_on_moss": {
+    "typ": 2,
+    "unit": "per m2",
+    "flag": "guessed",
+    "src": [
+     "plan",
+     "B"
+    ],
+    "at": "plan 2.2; B part 1",
+    "basis": "B's choice, held against the falling weight"
+   },
+   "recipe_note": "27 Dec 2026, B/RESULT-W1269-WOOD.md; at most three in a heap, none touching"
+  },
+  {
+   "id": "rotten-wood",
+   "name": "Block of rotten wood",
+   "recipe": "wood",
+   "recipe_state": "built",
+   "from_trees": [
+    "douglas-fir",
+    "western-hemlock"
+   ],
+   "laid": true,
+   "only_near_log": {
+    "typ": 0.5,
+    "unit": "m",
+    "flag": "guessed",
+    "src": "plan",
+    "at": "4.1, table of trees",
+    "basis": "it breaks off a log and stays there"
+   },
+   "length": {
+    "low": 6,
+    "typ": 10,
+    "high": 15,
+    "unit": "cm",
+    "flag": "guessed",
+    "src": "plan",
+    "at": "2.2 and 2.4",
+    "basis": "no source gives a size"
+   },
+   "thickness": {
+    "low": 1.2,
+    "typ": 2,
+    "high": 2.4,
+    "unit": "cm",
+    "flag": "guessed",
+    "src": "plan",
+    "at": "2.4",
+    "basis": "never over 5 cm high, or it could hide something"
+   },
+   "count_nature": {
+    "unit": "per m2",
+    "flag": "not found",
+    "looked": "B part 3: no size and no count found",
+    "until_then": "lay B's guess, by the logs only"
+   },
+   "count_laid": {
+    "typ": 6,
+    "unit": "per m2",
+    "flag": "guessed",
+    "src": [
+     "plan",
+     "B"
+    ],
+    "at": "plan 2.2; B part 1",
+    "basis": "B's choice"
+   },
+   "spread": [
+    {
+     "tree": "douglas-fir",
+     "between": "nothing",
+     "full": {
+      "typ": 10,
+      "unit": "m",
+      "flag": "guessed",
+      "src": "plan",
+      "at": "4.1, table of trees",
+      "basis": "it lies by its log, not by the living tree"
+     },
+     "none": {
+      "typ": 10,
+      "unit": "m",
+      "flag": "guessed",
+      "src": "plan",
+      "at": "4.1, table of trees",
+      "basis": "it lies by its log, not by the living tree"
+     }
+    },
+    {
+     "tree": "western-hemlock",
+     "between": "nothing",
+     "full": {
+      "typ": 10,
+      "unit": "m",
+      "flag": "guessed",
+      "src": "plan",
+      "at": "4.1, table of trees",
+      "basis": "it lies by its log, not by the living tree"
+     },
+     "none": {
+      "typ": 10,
+      "unit": "m",
+      "flag": "guessed",
+      "src": "plan",
+      "at": "4.1, table of trees",
+      "basis": "it lies by its log, not by the living tree"
+     }
+    }
+   ],
+   "sunk": {
+    "low": 25,
+    "high": 45,
+    "unit": "%",
+    "flag": "guessed",
+    "src": "plan",
+    "at": "2.7",
+    "basis": "light things lie on top"
+   },
+   "colours": {
+    "outside": {
+     "rgb": [
+      94,
+      74,
+      59
+     ],
+     "typ": 78,
+     "unit": "of 255",
+     "flag": "estimated",
+     "src": [
+      "plan"
+     ],
+     "at": "2.4, target colours",
+     "off": "photo-D9B79A1D",
+     "basis": "set by eye after this photo, with the needle floor at 137"
+    },
+    "split": {
+     "rgb": [
+      149,
+      110,
+      79
+     ],
+     "typ": 118,
+     "unit": "of 255",
+     "flag": "estimated",
+     "src": [
+      "plan"
+     ],
+     "at": "2.4, target colours",
+     "off": "photo-D9B79A1D",
+     "basis": "set by eye after this photo, with the needle floor at 137"
+    }
+   },
+   "detail": {},
+   "made_from": [
+    "photo-D9B79A1D",
+    "scan-dry-branches"
+   ],
+   "recipe_note": "27 Dec 2026, B/RESULT-W1269-WOOD.md; its shade starts at the rim"
+  },
+  {
+   "id": "needle-clump",
+   "name": "Small clump of Douglas-fir needles",
+   "recipe": "needles",
+   "recipe_state": "built",
+   "from_trees": [
+    "douglas-fir"
+   ],
+   "laid": true,
+   "length": {
+    "low": 15,
+    "typ": 20,
+    "high": 30,
+    "unit": "mm",
+    "flag": "measured",
+    "src": [
+     "gym-fir",
+     "B"
+    ],
+    "at": "species page: 15 to 30 mm; B part 3: old firs 2 cm"
+   },
+   "thickness": {
+    "low": 0.85,
+    "typ": 1.0,
+    "high": 1.2,
+    "unit": "mm",
+    "flag": "guessed",
+    "src": "plan",
+    "at": "2.2",
+    "basis": "a little thicker than real, so that it shows"
+   },
+   "count_nature": {
+    "unit": "per m2",
+    "flag": "not found",
+    "looked": "B part 3: loose clumps of 5 to 20 on moss, no count",
+    "until_then": "lay B's guess, close look only"
+   },
+   "count_laid": {
+    "typ": 32,
+    "unit": "per m2",
+    "flag": "guessed",
+    "src": [
+     "plan",
+     "B"
+    ],
+    "at": "plan 2.2; B part 1",
+    "basis": "B's choice"
+   },
+   "count_on_moss": {
+    "typ": 20,
+    "unit": "per m2",
+    "flag": "guessed",
+    "src": "plan",
+    "at": "2.2",
+    "basis": "half as many, as in Luke's moss photo"
+   },
+   "spread": [
+    {
+     "tree": "douglas-fir",
+     "between": "nothing",
+     "full": {
+      "typ": 10,
+      "unit": "m",
+      "flag": "guessed",
+      "src": "plan",
+      "at": "4.1, table of trees",
+      "basis": "these firs are 56 to 83 m tall, so things fall wide; B's guess"
+     },
+     "none": {
+      "typ": 10,
+      "unit": "m",
+      "flag": "guessed",
+      "src": "plan",
+      "at": "4.1, table of trees",
+      "basis": "these firs are 56 to 83 m tall, so things fall wide; B's guess"
+     }
+    }
+   ],
+   "sunk": {
+    "typ": 0,
+    "unit": "%",
+    "flag": "guessed",
+    "src": "plan",
+    "at": "2.7",
+    "basis": "it lies on top or over the edge of another piece"
+   },
+   "colours": {
+    "new": {
+     "rgb": [
+      185,
+      142,
+      97
+     ],
+     "typ": 150,
+     "unit": "of 255",
+     "flag": "guessed",
+     "src": "ours",
+     "at": "plan 2.4, target colours",
+     "off": "own",
+     "basis": "no file is named for needles. Orange-brown, as research B says; painted by script"
+    },
+    "old": {
+     "rgb": [
+      130,
+      99,
+      71
+     ],
+     "typ": 105,
+     "unit": "of 255",
+     "flag": "guessed",
+     "src": "ours",
+     "at": "plan 2.4, target colours",
+     "off": "own",
+     "basis": "no file is named for needles. Orange-brown, as research B says; painted by script"
+    }
+   },
+   "detail": {
+    "needles_in_a_clump": {
+     "typ": 10,
+     "unit": "pieces",
+     "flag": "guessed",
+     "src": "plan",
+     "at": "2.2",
+     "basis": "B saw clumps of 5 to 20"
+    },
+    "old_ones": {
+     "typ": 70,
+     "unit": "%",
+     "flag": "guessed",
+     "src": "plan",
+     "at": "2.4",
+     "basis": "old needles are the most"
+    }
+   },
+   "made_from": [],
+   "recipe_note": "27 Dec 2026, B/RESULT-W1269-WOOD.md; many more of them since the fuller needle ground (V657)"
+  }
+ ],
+ "rules": [
+  {
+   "rule": "needles gather at the trunks",
+   "holds": "weakly",
+   "laying": "none",
+   "strength": null,
+   "src": "sweep"
+  },
+  {
+   "rule": "hollows hold more",
+   "holds": "yes",
+   "laying": "hollow",
+   "strength": {
+    "typ": 1.5,
+    "unit": "times",
+    "flag": "guessed",
+    "src": "plan",
+    "at": "4.1, rule 2",
+    "basis": "the wide comb found 1.7 for the soft layer; for loose pieces nobody measured it"
+   }
+  },
+  {
+   "rule": "things gather along logs",
+   "holds": "yes",
+   "laying": "log",
+   "strength": {
+    "typ": 2,
+    "unit": "times",
+    "flag": "guessed",
+    "src": "plan",
+    "at": "4.1, rule 2",
+    "basis": "seen on Luke's photos, not counted; within 20 cm of a log"
+   }
+  },
+  {
+   "rule": "young trees stand on logs",
+   "holds": "yes",
+   "laying": "none",
+   "strength": {
+    "typ": 98,
+    "unit": "%",
+    "flag": "measured",
+    "src": "christy",
+    "at": "B part 3: 247 of 252 seedlings on logs, Reference Stand 7"
+   },
+   "note": "not laid in the first patch"
+  },
+  {
+   "rule": "moss covers a fallen log",
+   "holds": "yes",
+   "laying": "none",
+   "strength": {
+    "low": 11,
+    "high": 19,
+    "unit": "years",
+    "flag": "estimated",
+    "src": "sweep",
+    "at": "6.3, rule 7",
+    "basis": "a curve fitted to counted logs"
+   },
+   "note": "the logs are not changed"
+  },
+  {
+   "rule": "never spread evenly",
+   "holds": "yes",
+   "laying": "uneven",
+   "strength": {
+    "typ": 30,
+    "unit": "%",
+    "flag": "guessed",
+    "src": "plan",
+    "at": "4.1, rule 2",
+    "basis": "more or less by chance, in patches of 0.5 to 1 m"
+   }
+  }
+ ],
+ "never": [
+  {
+   "thing": "round, pale, smooth things: discs, domed leaves, smooth brown stones",
+   "why": "they look like caps"
+  },
+  {
+   "thing": "bright yellow or orange curled leaves",
+   "why": "they look like chanterelles"
+  },
+  {
+   "thing": "today's flat paper maple leaves",
+   "why": "ovals and paper shapes. Since V668 old growth gets real dead leaves of the big maple with veins and curl, few, brown and well away from chanterelle colours; they come from forest-floor-build, part leaves"
+  },
+  {
+   "thing": "loose cone scales, one by one",
+   "why": "small, pale and round"
+  },
+  {
+   "thing": "plates of thick bark in the first patch",
+   "why": "too few to matter there; they come with the whole floor"
+  }
+ ],
+ "files": [
+  {
+   "id": "photo-fir-cone",
+   "what": "Photo: Douglas Fir Female Cone",
+   "where": "https://commons.wikimedia.org/wiki/File:Douglas_Fir_Female_Cone.jpg",
+   "licence": "CC0 1.0, read on its own page",
+   "used_for": "only for Douglas-fir cones",
+   "of_tree": "douglas-fir",
+   "yes": "V619",
+   "yes_for": [
+    "pnw-old-growth"
+   ],
+   "yes_words": [
+    "Douglas_Fir_Female_Cone"
+   ]
+  },
+  {
+   "id": "photo-hemlock-cone",
+   "what": "Photo: Hemlock foliage and cone",
+   "where": "https://commons.wikimedia.org/wiki/File:Hemlock_foliage_and_cone.jpg",
+   "licence": "released into the public domain worldwide, read on its own page",
+   "used_for": "only for western hemlock cones",
+   "of_tree": "western-hemlock",
+   "yes": "V619",
+   "yes_for": [
+    "pnw-old-growth"
+   ],
+   "yes_words": [
+    "Hemlock_foliage_and_cone"
+   ]
+  },
+  {
+   "id": "photo-D9B79A1D",
+   "what": "Luke's own photo of moss with twigs",
+   "where": "G/exports/oregon_stands_gold/photos_work/",
+   "licence": "his own",
+   "used_for": "colours of rotten wood and twigs",
+   "of_tree": "none",
+   "yes": "V619",
+   "yes_for": [
+    "pnw-old-growth"
+   ],
+   "yes_words": [
+    "D9B79A1D"
+   ]
+  },
+  {
+   "id": "photo-F26C990B",
+   "what": "Luke's own photo of Douglas-fir bark",
+   "where": "G/exports/oregon_stands_gold/photos_work/",
+   "licence": "his own",
+   "used_for": "loose bark pieces",
+   "of_tree": "douglas-fir",
+   "yes": "V619",
+   "yes_for": [
+    "pnw-old-growth"
+   ],
+   "yes_words": [
+    "F26C990B"
+   ]
+  },
+  {
+   "id": "scan-dry-branches",
+   "what": "Scan: Dry Branches Medium 01",
+   "where": "https://polyhaven.com/a/dry_branches_medium_01",
+   "licence": "CC0, read on its own page",
+   "used_for": "for twigs, long sticks and rotten wood",
+   "of_tree": "none",
+   "yes": "V629",
+   "yes_for": [
+    "pnw-old-growth"
+   ],
+   "yes_words": [
+    "Dry Branches Medium 01"
+   ],
+   "yes_note": "grain only, and only on dead wood without a species name. The row names no other forest, so new growth is asked again"
+  }
+ ],
+ "game": {
+  "scene": "oregon_D1S1",
+  "forest_file": "FungiForage/Stands/oregon_D1S1/oregon_D1S1_patch.usdz",
+  "standing_file": "oregon_D1S1_standing.json, made by the one-line step of plan 4.1",
+  "places_file": "FungiForage/Resources/Foray/oregon_D1S1_places.json",
+  "floor_meshes": [
+   "ground_core_litter",
+   "ground_core_moss"
+  ],
+  "log_meshes": [
+   "logs"
+  ],
+  "log_over": {
+   "typ": 1,
+   "unit": "m",
+   "flag": "measured",
+   "src": "plan",
+   "at": "4.1, what a log is",
+   "note": "a joined part of the log mesh at least this long is a log or a stump. The longest loose bit is under 0.8 m, the shortest log over 1.5 m"
+  },
+  "trunk_meshes": [
+   "bark_"
+  ],
+  "not_trunks": [
+   "LIMB",
+   "DEAD",
+   "ACCI"
+  ],
+  "eye_height": {
+   "typ": 1.56,
+   "unit": "m",
+   "flag": "measured",
+   "src": "plan",
+   "at": "2.1"
+  },
+  "light_picture_side": {
+   "typ": 45,
+   "unit": "m",
+   "flag": "measured",
+   "src": "plan",
+   "at": "part 3, look of a piece"
+  },
+  "light_floor": "the needle floor",
+  "light_level": {
+   "typ": 137,
+   "unit": "of 255",
+   "flag": "measured",
+   "src": "plan",
+   "at": "part 3, paint level",
+   "note": "of the needle picture itself. As the game draws it: needles 136, moss 128 (own sum from the tints in GroundBlend.swift; test 2 measures it)"
+  },
+  "free_triangles": {
+   "typ": 23819,
+   "unit": "triangles",
+   "flag": "measured",
+   "src": "plan",
+   "at": "before part 2, what the limit is",
+   "note": "what W1270 took out of the forest file, whose cap is 1,488,000. It keeps the whole forest at about what version 10 drew. It is no speed number"
+  },
+  "near_log_share": {
+   "typ": 17,
+   "unit": "%",
+   "flag": "measured",
+   "src": "plan",
+   "at": "4.1, what a log is",
+   "note": "10.7 of the patch's 64 full square metres lie within half a metre of a log. Counted once by hand; the laying tool's 'measure' counts it again"
+  },
+  "moss_share": {
+   "typ": 41,
+   "unit": "%",
+   "flag": "measured",
+   "src": "plan",
+   "at": "2.1: 33 of 81 square metres"
+  },
+  "standing_places": {
+   "typ": 3,
+   "unit": "places",
+   "flag": "measured",
+   "src": "plan",
+   "at": "words"
+  },
+  "spots": {
+   "typ": 357,
+   "unit": "places",
+   "flag": "measured",
+   "src": "plan",
+   "at": "words",
+   "note": "how many, never where"
+  },
+  "phone_pictures": {
+   "low": 58.0,
+   "typ": 58.0,
+   "high": 58.1,
+   "unit": "per second",
+   "flag": "measured",
+   "src": "plan",
+   "at": "part 7: version 10 on Luke's iPhone 17 Pro, three samples of 3 seconds"
+  },
+  "phone_memory": {
+   "low": 1.2,
+   "high": 1.3,
+   "unit": "GB",
+   "flag": "measured",
+   "src": "plan",
+   "at": "part 7: version 10 on Luke's iPhone 17 Pro"
+  }
+ }
+}

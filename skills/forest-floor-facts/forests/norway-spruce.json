@@ -1,0 +1,450 @@
+{
+ "card": 1,
+ "id": "norway-spruce",
+ "state": "NOT READY. Parked by Luke (V489). A draft, not locked. What it needs first: forest-floor-build/references/second-forest.md",
+ "forest": {
+  "name": "Norwegian spruce forest, bilberry type, old",
+  "region": "south-eastern Norway",
+  "season": "autumn",
+  "shelf": "A fourth forest is parked by Luke (V489). Only he takes it off the shelf. Nothing of it is built before that",
+  "age": {"low": 62, "high": 163, "unit": "years", "flag": "stand-in", "src": "finland", "at": "tree stand table, first and last year of each stand", "from": "four old spruce stands in southern and central Finland (AU27, HEI565, KUO35, SII544), 62 to 163 years old"},
+  "height_above_sea": {"unit": "m", "flag": "not found", "looked": "Hågvar 2016, Sommerfeltia 16 and 22", "until_then": "pick it with the place"}
+ },
+ "for_luke": [
+  "This is a spruce forest like the ones round Oslo, with moss and bilberry on the ground.",
+  "No spruce forest stands in the game, and you have parked a fourth forest for now. This card only shows what we know and what we do not.",
+  "The ground is a carpet of moss, about {layers.moss_depth} thick, or bare brown needles under the trees. The moss would stay a flat picture: we have no recipe for moss with height.",
+  "Moss can cover anything from {layers.moss_cover} of the ground. It is thick between the trees and thin at the trunks.",
+  "The loose needles on top are only about {layers.needle_depth} deep.",
+  "Every year about {fall.new_cones_a_year|n} new cones fall on a square metre. They are big: about {pieces.spruce-cone.length} long.",
+  "Old cones sink into the moss. After {fall.cone_stays_whole} they were still whole. So we lay few on top: {pieces.spruce-cone.count_laid|n} on a square metre.",
+  "About {fall.bark_less_than_old_growth|n} times less bark falls than in your old forest. We lay none until somebody finds its true size.",
+  "Loose cone scales are tan and round and look like small caps. We never lay them.",
+  "Still missing: colours, how far things fall, the size of the bark flakes, and stones. A few photos of yours from a spruce forest without snow would close most of it. Until you have given them and said yes, nothing is painted."
+ ],
+ "sources": {
+  "ours": {"what": "Our own choice", "where": "this card", "read": "nothing to read: the reason stands with the number"},
+  "hagvar": {
+   "what": "Hågvar 2016, From litter to humus in a Norwegian spruce forest, Nordmoen, about 40 km north of Oslo",
+   "where": "https://www.mdpi.com/1999-4907/7/9/186",
+   "read": "opened on 26 Dec 2026"
+  },
+  "somm16": {
+   "what": "R. Økland and Eilertsen 1993, Sommerfeltia 16, Solhomfjell, southern Norway",
+   "where": "https://www.nhm.uio.no/forskning/ressurser/publikasjoner/sommerfeltia/previous/pdf/sommerfeltia-016-1993.pdf",
+   "read": "opened on 26 Dec 2026"
+  },
+  "somm22": {
+   "what": "T. Økland 1996, Sommerfeltia 22, ten spruce forests in Norway",
+   "where": "https://www.nhm.uio.no/forskning/ressurser/publikasjoner/sommerfeltia/previous/pdf/sommerfeltia-022-1996.pdf",
+   "read": "opened on 26 Dec 2026"
+  },
+  "gym-spruce": {"what": "Gymnosperm Database, Norway spruce", "where": "https://www.conifers.org/pi/Picea_abies.php", "read": "opened on 26 Dec 2026"},
+  "tso": {"what": "Trees and Shrubs Online, Norway spruce", "where": "https://www.treesandshrubsonline.org/articles/picea/picea-abies/", "read": "opened on 26 Dec 2026"},
+  "finland": {
+   "what": "Litter fall in 34 boreal forests in Finland, raw tables",
+   "where": "https://zenodo.org/records/5722948",
+   "read": "opened, raw tables added up on 26 Dec 2026. CC BY 4.0: we quote numbers, no file goes into the game"
+  },
+  "fcrn023": {"what": "Forest Research, cone crops of conifers in Britain", "where": "https://cdn.forestresearch.gov.uk/2016/05/fcrn023.pdf", "read": "opened on 26 Dec 2026"},
+  "nesf": {
+   "what": "Natural Fuels Photo Series, spruce and fir in the north-east of the USA, raw tables",
+   "where": "https://depts.washington.edu/nwfire/dps/data/NESF_text.zip",
+   "read": "opened, raw tables counted on 26 Dec 2026"
+  },
+  "nibio": {
+   "what": "Report on the Norwegian forest inventory, SOL Oppdragsrapport 2015-06",
+   "where": "https://nibio.brage.unit.no/nibio-xmlui/bitstream/handle/11250/2436839/SOL-Oppdragsrapport-2015-06.pdf",
+   "read": "second hand: quoted by a search, the report itself did not open"
+  },
+  "sweden": {
+   "what": "Swedish National Forest Inventory, plants on the ground, all forest",
+   "where": "https://skogsstatistik.slu.se/sq/bfd7dd1b-0f4d-44c6-b94b-897d9f8fa524",
+   "read": "second hand, through the wide comb 6.1"
+  },
+  "juola": {"what": "Juola and others 2022, light given back by tree bark", "where": "https://doi.org/10.1002/ece3.8718", "read": "second hand, through research C part 1"},
+  "count": {"what": "Our own count of scales on one photo of a spruce cone", "where": "B/RESEARCH-W1269-SWEEP.md, part 6.4", "read": "opened"},
+  "og": {"what": "Our old growth card", "where": "forests/pnw-old-growth.json", "read": "opened"},
+  "plan": {"what": "The one plan for the first patch", "where": "B/PLAN-W1269.md", "read": "opened"}
+ },
+ "trees": [
+  {
+   "id": "norway-spruce",
+   "name": "Norway spruce",
+   "latin": "Picea abies",
+   "mesh_code": "PIAB",
+   "per_hectare": {"low": 220, "typ": 323, "high": 596, "unit": "per hectare", "flag": "stand-in", "src": "finland", "at": "tree stand table, last year of each stand, trunks from 7 cm", "from": "four old spruce stands in southern and central Finland (AU27, HEI565, KUO35, SII544), 62 to 163 years old"},
+   "height": {"low": 24.3, "typ": 27.9, "high": 35.4, "unit": "m", "flag": "stand-in", "src": "finland", "at": "tree stand table, height of the leading trees, last year", "note": "a stand of about 50 years near Oslo was 10 to 20 m high (Hågvar)", "from": "four old spruce stands in southern and central Finland (AU27, HEI565, KUO35, SII544), 62 to 163 years old"},
+   "drops": ["thick-twig", "thin-twig", "long-stick", "spruce-cone", "needle-clump", "bark-flake", "stripped-cone"]
+  }
+ ],
+ "layers": {
+  "needle_cover": {"low": 24, "typ": 76, "high": 88, "unit": "%", "flag": "stand-in", "src": "nesf", "at": "ground table, conifer litter", "from": "eleven red spruce and balsam fir sites in Maine and Vermont"},
+  "needle_depth": {"low": 1, "typ": 1, "high": 1.5, "unit": "cm", "flag": "stand-in", "src": "hagvar", "at": "caption of figure 9: 1 cm; site description: 1 to 1.5 cm", "from": "one spruce forest of about 50 years at Nordmoen, 40 km north of Oslo. This card is about an old one"},
+  "bare_needle_mats": {"low": 1, "high": 2, "unit": "m2", "flag": "stand-in", "src": "hagvar", "at": "site description", "note": "bare patches of needles under some of the trees", "from": "one spruce forest of about 50 years at Nordmoen, 40 km north of Oslo. This card is about an old one"},
+  "moss_cover": {"low": 0, "high": 95, "unit": "%", "flag": "measured", "src": "somm16", "at": "page 185, type 5.1-1, 46 plots", "note": "no average is given"},
+  "moss_depth": {"typ": 4, "unit": "cm", "flag": "stand-in", "src": "hagvar", "at": "caption of figure 9. The site description says only 'several cm'", "from": "one spruce forest of about 50 years at Nordmoen, 40 km north of Oslo. This card is about an old one"},
+  "red_stemmed_feather_moss": {"typ": 20.7, "unit": "%", "flag": "stand-in", "src": "sweden", "at": "wide comb 6.1", "from": "all Swedish forest together"},
+  "stair_step_moss": {"typ": 16.1, "unit": "%", "flag": "stand-in", "src": "sweden", "at": "wide comb 6.1", "from": "all Swedish forest together"},
+  "bilberry": {"typ": 11.7, "unit": "%", "flag": "stand-in", "src": "sweden", "at": "wide comb 6.1", "from": "all Swedish forest together"},
+  "lichen_cover": {"unit": "%", "flag": "not found", "looked": "Sommerfeltia 16 and 22, Hågvar", "until_then": "lay none"},
+  "soft_layer_depth": {"low": 4, "high": 8, "unit": "cm", "flag": "measured", "src": "somm16", "at": "page 185, type 5.1-1, humus", "note": "Hågvar: 6 to 9 cm with litter and moss"},
+  "bare_soil": {"unit": "%", "flag": "not found", "looked": "Sommerfeltia 16 and 22, Hågvar", "until_then": "lay none"}
+ },
+ "nature": {
+  "sticks_thin": {"low": 13.5, "typ": 32.4, "high": 65.4, "unit": "m per m2", "flag": "stand-in", "src": "nesf", "at": "woody table, up to 0.25 inch; own sum from the raw tables with the fuel handbook's formula", "from": "eleven red spruce and balsam fir sites in Maine and Vermont"},
+  "sticks_middle": {"low": 1.2, "typ": 2.8, "high": 5.0, "unit": "m per m2", "flag": "stand-in", "src": "nesf", "at": "woody table, 0.26 to 1 inch; own sum from the raw tables with the fuel handbook's formula", "from": "eleven red spruce and balsam fir sites in Maine and Vermont"},
+  "sticks_thick": {"low": 0.1, "typ": 0.5, "high": 0.9, "unit": "m per m2", "flag": "stand-in", "src": "nesf", "at": "woody table, 1.1 to 3 inch; own sum from the raw tables with the fuel handbook's formula", "from": "eleven red spruce and balsam fir sites in Maine and Vermont"},
+  "logs_8_to_23_cm": {"low": 0, "typ": 4.9, "high": 11.3, "unit": "per 100 m2", "flag": "stand-in", "src": "nesf", "at": "woody table, 3.1 to 9 inch, sound and rotten", "from": "eleven red spruce and balsam fir sites in Maine and Vermont"},
+  "logs_over_23_cm": {"low": 0, "typ": 0.25, "high": 4.0, "unit": "per 100 m2", "flag": "stand-in", "src": "nesf", "at": "woody table, over 9 inch", "from": "eleven red spruce and balsam fir sites in Maine and Vermont"},
+  "dead_wood": {"typ": 13.8, "unit": "m3 per hectare", "flag": "estimated", "src": "nibio", "at": "spruce forest, tenth inventory", "note": "standing and lying together, all Norway. Ordinary Swedish forest 9.9, protected 28.3 (wide comb 6.2)", "basis": "second hand: a search quoted the report, which did not open. Read it before this number is used"},
+  "stones": {"unit": "per 100 m2", "flag": "not found", "looked": "Sommerfeltia 16 says only 'high stone content'; Nordmoen has none", "until_then": "lay none"}
+ },
+ "fall": {
+  "twigs": {"low": 20.5, "typ": 32.0, "high": 55.5, "unit": "g per m2 per year", "flag": "stand-in", "src": "finland", "at": "fraction 12, branches; yearly sums of the raw table, averaged for each stand; low, middle and high of the four stands", "from": "four old spruce stands in southern and central Finland (AU27, HEI565, KUO35, SII544), 62 to 163 years old"},
+  "cones": {"low": 21.0, "typ": 26.5, "high": 51.5, "unit": "g per m2 per year", "flag": "stand-in", "src": "finland", "at": "fractions 9 and 10, cones and scales; yearly sums of the raw table, averaged for each stand; low, middle and high of the four stands", "from": "four old spruce stands in southern and central Finland (AU27, HEI565, KUO35, SII544), 62 to 163 years old"},
+  "bark": {"low": 2.1, "typ": 3.9, "high": 8.8, "unit": "g per m2 per year", "flag": "stand-in", "src": "finland", "at": "fraction 14, bark, five to seven years a stand; yearly sums of the raw table, averaged for each stand; low, middle and high of the four stands", "from": "four old spruce stands in southern and central Finland (AU27, HEI565, KUO35, SII544), 62 to 163 years old"},
+  "bark_less_than_old_growth": {"typ": 12, "unit": "times", "flag": "estimated", "src": ["finland", "og"], "at": "bark, both cards", "basis": "48 g in old growth over 3.9 g here"},
+  "needles": {"low": 140, "typ": 161, "high": 206, "unit": "g per m2 per year", "flag": "stand-in", "src": "finland", "at": "fraction 4, needles; yearly sums of the raw table, averaged for each stand; low, middle and high of the four stands", "from": "four old spruce stands in southern and central Finland (AU27, HEI565, KUO35, SII544), 62 to 163 years old"},
+  "new_cones_in_half_a_year": {"low": 0, "typ": 2.2, "high": 8.0, "unit": "per m2", "flag": "stand-in", "src": "fcrn023", "at": "table 7c, poor, middle and rich year", "note": "new cones only; the poor years gave 0 to 0.6", "from": "planted Norway spruce in Britain"},
+  "new_cones_a_year": {"low": 1.8, "typ": 2.2, "high": 4.3, "unit": "per m2 per year", "flag": "estimated", "src": ["finland", "fcrn023"], "at": "cone weight, fractions 9 and 10; table 7c", "basis": "yearly weight of fallen cones, 21 to 51.5 g, over 12 g. The 12 g is no weighed cone: it is the middle catch of one trap, so this may be wrong by twice. Britain counted 2.2 in half a middle year"},
+  "years_between_big_crops": {"low": 4, "typ": 5, "high": 10, "unit": "years", "flag": "stand-in", "src": "fcrn023", "at": "table 2", "from": "planted Norway spruce in Britain"},
+  "cone_under_the_moss": {"typ": 2.5, "unit": "cm", "flag": "stand-in", "src": "hagvar", "at": "cone experiment, after 9 years", "note": "top of the cone below the green moss. 3.3 cm after 11 and 13 years", "from": "one spruce forest of about 50 years at Nordmoen, 40 km north of Oslo. This card is about an old one"},
+  "cone_stays_whole": {"typ": 13, "unit": "years", "flag": "stand-in", "src": "hagvar", "at": "cone experiment, last check: still whole after 13 years", "note": "one cone of 28 years was found by chance, in a plot without moss (part 3.4). It says nothing about the others", "from": "one spruce forest of about 50 years at Nordmoen, 40 km north of Oslo. This card is about an old one"}
+ },
+ "pieces": [
+  {
+   "id": "thick-twig",
+   "name": "Thick spruce twig, wet or bare",
+   "recipe": "twig",
+   "recipe_state": "written",
+   "from_trees": ["norway-spruce"],
+   "laid": true,
+   "length": {"low": 8, "typ": 17, "high": 29, "unit": "cm", "flag": "guessed", "src": "og", "at": "thick twig", "basis": "as in old growth: no source gives lengths for spruce"},
+   "thickness": {"low": 3, "typ": 5.5, "high": 8, "unit": "mm", "flag": "guessed", "src": "og", "at": "thick twig", "basis": "as in old growth"},
+   "count_nature": {"unit": "per m2", "flag": "not found", "looked": "wide comb 6.2, Finnish tables (weight only)", "until_then": "use the metres of stick in 'nature'"},
+   "count_laid": {"low": 5, "typ": 10, "high": 18, "unit": "per m2", "flag": "guessed", "src": "ours", "at": "chosen for this card", "basis": "between two hints: a third of old growth's twigs fall in a year, but as many metres of thin stick lie there"},
+   "spread": [
+    {
+     "tree": "norway-spruce",
+     "between": "fewer and fewer",
+     "full": {"typ": 3, "unit": "m", "flag": "guessed", "src": "ours", "at": "chosen for this card", "basis": "nobody measured how far things fall. In old growth it is the crown's own reach; a spruce crown is about 2 to 3 m wide on each side"},
+     "none": {"typ": 5, "unit": "m", "flag": "guessed", "src": "ours", "at": "chosen for this card", "basis": "nobody measured how far things fall. In old growth it is the crown's own reach; a spruce crown is about 2 to 3 m wide on each side"}
+    }
+   ],
+   "sunk": {"typ": 15, "unit": "%", "flag": "guessed", "src": "og", "at": "thick twig", "basis": "as in old growth"},
+   "colours": {
+    "wet": {"unit": "of 255", "flag": "not found", "looked": "wide comb 5.7: for spruce only two red values (needle 89, bark 55)", "until_then": "ask Luke for one photo of twigs on a spruce floor, without snow. Until he has given one and said yes to it, painting stops"},
+    "bare": {"unit": "of 255", "flag": "not found", "looked": "wide comb 5.7: for spruce only two red values (needle 89, bark 55)", "until_then": "ask Luke for one photo of twigs on a spruce floor, without snow. Until he has given one and said yes to it, painting stops"}
+   },
+   "detail": {
+    "bare_ones": {"typ": 50, "unit": "%", "flag": "guessed", "src": "og", "at": "thick twig", "basis": "as in old growth"}
+   },
+   "made_from": []
+  },
+  {
+   "id": "thin-twig",
+   "name": "Thin spruce twig",
+   "recipe": "twig",
+   "recipe_state": "written",
+   "from_trees": ["norway-spruce"],
+   "laid": true,
+   "length": {"low": 5, "typ": 8, "high": 12, "unit": "cm", "flag": "guessed", "src": "og", "at": "thin twig", "basis": "as in old growth"},
+   "thickness": {"low": 1, "typ": 2, "high": 3, "unit": "mm", "flag": "guessed", "src": "og", "at": "thin twig", "basis": "as in old growth"},
+   "count_nature": {"unit": "per m2", "flag": "not found", "looked": "wide comb 6.2, Finnish tables (weight only)", "until_then": "use the metres of stick in 'nature'"},
+   "count_laid": {"low": 4, "typ": 8, "high": 12, "unit": "per m2", "flag": "guessed", "src": "ours", "at": "chosen for this card", "basis": "as the thick twig"},
+   "spread": [
+    {
+     "tree": "norway-spruce",
+     "between": "fewer and fewer",
+     "full": {"typ": 3, "unit": "m", "flag": "guessed", "src": "ours", "at": "chosen for this card", "basis": "nobody measured how far things fall. In old growth it is the crown's own reach; a spruce crown is about 2 to 3 m wide on each side"},
+     "none": {"typ": 5, "unit": "m", "flag": "guessed", "src": "ours", "at": "chosen for this card", "basis": "nobody measured how far things fall. In old growth it is the crown's own reach; a spruce crown is about 2 to 3 m wide on each side"}
+    }
+   ],
+   "sunk": {"typ": 15, "unit": "%", "flag": "guessed", "src": "og", "at": "thin twig", "basis": "as in old growth"},
+   "colours": {
+    "wet": {"unit": "of 255", "flag": "not found", "looked": "wide comb 5.7: for spruce only two red values (needle 89, bark 55)", "until_then": "ask Luke for one photo of twigs on a spruce floor, without snow. Until he has given one and said yes to it, painting stops"},
+    "bare": {"unit": "of 255", "flag": "not found", "looked": "wide comb 5.7: for spruce only two red values (needle 89, bark 55)", "until_then": "ask Luke for one photo of twigs on a spruce floor, without snow. Until he has given one and said yes to it, painting stops"}
+   },
+   "detail": {
+    "bare_ones": {"typ": 50, "unit": "%", "flag": "guessed", "src": "og", "at": "thick twig", "basis": "as in old growth"}
+   },
+   "made_from": []
+  },
+  {
+   "id": "long-stick",
+   "name": "Long stick",
+   "recipe": "stick",
+   "recipe_state": "written",
+   "from_trees": ["norway-spruce"],
+   "laid": true,
+   "length": {"low": 40, "typ": 80, "high": 120, "unit": "cm", "flag": "guessed", "src": "og", "at": "long stick", "basis": "as in old growth"},
+   "thickness": {"low": 10, "typ": 17, "high": 25, "unit": "mm", "flag": "guessed", "src": "og", "at": "long stick", "basis": "as in old growth"},
+   "count_nature": {"unit": "per m2", "flag": "not found", "looked": "wide comb 6.2", "until_then": "use the metres of middle stick in 'nature'"},
+   "count_laid": {"low": 0.2, "typ": 0.35, "high": 0.5, "unit": "per m2", "flag": "guessed", "src": "ours", "at": "chosen for this card", "basis": "old growth's half a stick, less because 2.8 m of middle stick lie there against 4.0"},
+   "spread": [
+    {
+     "tree": "norway-spruce",
+     "between": "fewer and fewer",
+     "full": {"typ": 3, "unit": "m", "flag": "guessed", "src": "ours", "at": "chosen for this card", "basis": "nobody measured how far things fall. In old growth it is the crown's own reach; a spruce crown is about 2 to 3 m wide on each side"},
+     "none": {"typ": 5, "unit": "m", "flag": "guessed", "src": "ours", "at": "chosen for this card", "basis": "nobody measured how far things fall. In old growth it is the crown's own reach; a spruce crown is about 2 to 3 m wide on each side"}
+    }
+   ],
+   "sunk": {"typ": 15, "unit": "%", "flag": "guessed", "src": "og", "at": "long stick", "basis": "as in old growth"},
+   "colours": {
+    "grey": {"unit": "of 255", "flag": "not found", "looked": "wide comb 5.7: for spruce only two red values (needle 89, bark 55)", "until_then": "ask Luke for one photo of dead spruce branches, without snow. Until he has given one and said yes to it, painting stops"}
+   },
+   "detail": {},
+   "made_from": []
+  },
+  {
+   "id": "spruce-cone",
+   "name": "Norway spruce cone",
+   "recipe": "cone",
+   "recipe_state": "none",
+   "from_trees": ["norway-spruce"],
+   "laid": true,
+   "length": {"low": 10, "typ": 12.5, "high": 16, "unit": "cm", "flag": "estimated", "src": "gym-spruce", "at": "species page: 12 to 16 cm, seldom 10", "basis": "the page gives a range only. Four museum cones are 9.7 to 13.1 cm long (wide comb 3). 12.5 lies between the two: our choice"},
+   "thickness": {"low": 1.5, "typ": 2.5, "high": 4, "unit": "cm", "flag": "measured", "src": ["tso", "hagvar"], "at": "Trees and Shrubs Online: 1.5 to 4 cm, seldom 5. Hågvar, cone experiment: 2.5 cm", "note": "neither says how wide an open cone is and how wide a closed one. A photo with a ruler would settle it"},
+   "count_nature": {"unit": "per m2", "flag": "not found", "looked": "Hågvar, Sommerfeltia 16 and 22, FCRN023, Finnish tables: only what falls in a year", "until_then": "use 'new_cones_a_year' in 'fall'"},
+   "count_laid": {"low": 1, "typ": 4, "high": 8, "unit": "per m2", "flag": "guessed", "src": "ours", "at": "chosen for this card", "basis": "about two years of falling; older ones sink into the moss"},
+   "spread": [
+    {
+     "tree": "norway-spruce",
+     "between": "fewer and fewer",
+     "full": {"typ": 4, "unit": "m", "flag": "guessed", "src": "ours", "at": "chosen for this card", "basis": "old growth lets cones fall a seventh of the tree's height; a seventh of 28 m is 4 m"},
+     "none": {"typ": 6, "unit": "m", "flag": "guessed", "src": "ours", "at": "chosen for this card", "basis": "old growth lets cones fall a seventh of the tree's height; a seventh of 28 m is 4 m"}
+    }
+   ],
+   "sunk": {"typ": 20, "unit": "%", "flag": "guessed", "src": "og", "at": "Douglas-fir cone", "basis": "as in old growth"},
+   "sunk_old": {"typ": 70, "unit": "%", "flag": "guessed", "src": "ours", "at": "chosen for this card", "basis": "Hågvar: after 9 years the whole cone is under the moss, so old ones just peep out"},
+   "colours": {
+    "scales": {"unit": "of 255", "flag": "not found", "looked": "wide comb 5.7: for spruce only two red values (needle 89, bark 55)", "until_then": "ask Luke for one photo of fresh and old spruce cones, without snow. Until he has given one and said yes to it, painting stops"},
+    "old scales": {"unit": "of 255", "flag": "not found", "looked": "wide comb 5.7: for spruce only two red values (needle 89, bark 55)", "until_then": "ask Luke for one photo of fresh and old spruce cones, without snow. Until he has given one and said yes to it, painting stops"}
+   },
+   "detail": {
+    "old_ones": {"typ": 50, "unit": "%", "flag": "guessed", "src": "og", "at": "Douglas-fir cone", "basis": "as in old growth; most old ones lie under the moss"},
+    "scales": {"low": 145, "typ": 170, "high": 195, "unit": "pieces", "flag": "estimated", "src": "count", "at": "wide comb 6.4", "basis": "our count on one photo, 15 % either way"},
+    "scale_length": {"low": 18, "high": 30, "unit": "mm", "flag": "measured", "src": "gym-spruce", "at": "species page"},
+    "scale_width": {"low": 15, "high": 20, "unit": "mm", "flag": "measured", "src": "gym-spruce", "at": "species page"}
+   },
+   "made_from": [],
+   "recipe_note": "a first try with numbers was taken out: nobody could draw the cone from it (second-forest.md)"
+  },
+  {
+   "id": "needle-clump",
+   "name": "Small clump of spruce needles",
+   "recipe": "needles",
+   "recipe_state": "none",
+   "from_trees": ["norway-spruce"],
+   "laid": true,
+   "length": {"low": 10, "typ": 18, "high": 25, "unit": "mm", "flag": "measured", "src": "gym-spruce", "at": "species page: 1 to 2.5 cm"},
+   "thickness": {"low": 1, "high": 2, "unit": "mm", "flag": "measured", "src": "tso", "at": "leaves: 8 to 20 mm long, seldom 30, 1 to 2 mm wide, pointed, four-sided"},
+   "count_nature": {"unit": "per m2", "flag": "not found", "looked": "Hågvar, Sommerfeltia 16 and 22", "until_then": "lay the guess, close look only"},
+   "count_laid": {"typ": 40, "unit": "per m2", "flag": "guessed", "src": "ours", "at": "chosen for this card", "basis": "as in old growth"},
+   "count_on_moss": {"typ": 10, "unit": "per m2", "flag": "guessed", "src": "ours", "at": "chosen for this card", "basis": "fewer than in old growth: the moss is closed between the trees"},
+   "spread": [
+    {
+     "tree": "norway-spruce",
+     "between": "fewer and fewer",
+     "full": {"typ": 3, "unit": "m", "flag": "guessed", "src": "ours", "at": "chosen for this card", "basis": "nobody measured how far things fall. In old growth it is the crown's own reach; a spruce crown is about 2 to 3 m wide on each side"},
+     "none": {"typ": 5, "unit": "m", "flag": "guessed", "src": "ours", "at": "chosen for this card", "basis": "nobody measured how far things fall. In old growth it is the crown's own reach; a spruce crown is about 2 to 3 m wide on each side"}
+    }
+   ],
+   "sunk": {"typ": 0, "unit": "%", "flag": "guessed", "src": "og", "at": "needle clump", "basis": "as in old growth"},
+   "colours": {
+    "new": {"unit": "of 255", "flag": "not found", "looked": "wide comb 5.7: for spruce only two red values (needle 89, bark 55)", "until_then": "ask Luke for one photo of fallen spruce needles, without snow. Until he has given one and said yes to it, painting stops"},
+    "old": {"unit": "of 255", "flag": "not found", "looked": "wide comb 5.7: for spruce only two red values (needle 89, bark 55)", "until_then": "ask Luke for one photo of fallen spruce needles, without snow. Until he has given one and said yes to it, painting stops"}
+   },
+   "detail": {
+    "needles_in_a_clump": {"typ": 10, "unit": "pieces", "flag": "guessed", "src": "og", "at": "needle clump", "basis": "as in old growth"},
+    "old_ones": {"typ": 70, "unit": "%", "flag": "guessed", "src": "og", "at": "needle clump", "basis": "as in old growth"}
+   },
+   "made_from": [],
+   "recipe_note": "a first try with numbers was taken out: its triangles did not add up (second-forest.md)",
+   "near_trunk": {
+    "tree": "norway-spruce",
+    "trees_over": {"typ": 10, "unit": "m", "flag": "guessed", "src": "ours", "at": "chosen for this card", "basis": "every grown spruce"},
+    "within": {"typ": 1, "unit": "m", "flag": "guessed", "src": "ours", "at": "chosen for this card", "basis": "Sommerfeltia 22 says 'close to the stems', without a number"},
+    "count": {"typ": 60, "unit": "per m2", "flag": "guessed", "src": "ours", "at": "chosen for this card", "basis": "half as many again: needles lie loose and thick at the stems, no number is given"}
+   }
+  },
+  {
+   "id": "rotten-wood",
+   "name": "Block of rotten wood",
+   "recipe": "wood",
+   "recipe_state": "written",
+   "from_trees": ["norway-spruce"],
+   "laid": true,
+   "only_near_log": {"typ": 0.5, "unit": "m", "flag": "guessed", "src": "og", "at": "rotten wood", "basis": "as in old growth"},
+   "length": {"low": 6, "typ": 10, "high": 15, "unit": "cm", "flag": "guessed", "src": "og", "at": "rotten wood", "basis": "as in old growth"},
+   "thickness": {"low": 1.2, "typ": 2, "high": 2.4, "unit": "cm", "flag": "guessed", "src": "og", "at": "rotten wood", "basis": "as in old growth"},
+   "count_nature": {"unit": "per m2", "flag": "not found", "looked": "wide comb 6.2", "until_then": "lay the guess, by the logs only"},
+   "count_laid": {"typ": 4, "unit": "per m2", "flag": "guessed", "src": "ours", "at": "chosen for this card", "basis": "as in old growth"},
+   "spread": [
+    {
+     "tree": "norway-spruce",
+     "between": "nothing",
+     "full": {"typ": 10, "unit": "m", "flag": "guessed", "src": "ours", "at": "chosen for this card", "basis": "it lies by its log, not by the living tree"},
+     "none": {"typ": 10, "unit": "m", "flag": "guessed", "src": "ours", "at": "chosen for this card", "basis": "it lies by its log, not by the living tree"}
+    }
+   ],
+   "sunk": {"low": 10, "high": 20, "unit": "%", "flag": "guessed", "src": "og", "at": "rotten wood", "basis": "light things lie on top"},
+   "colours": {
+    "outside": {"unit": "of 255", "flag": "not found", "looked": "wide comb 5.7: for spruce only two red values (needle 89, bark 55)", "until_then": "ask Luke for one photo of a rotten spruce log, without snow. Until he has given one and said yes to it, painting stops"},
+    "split": {"unit": "of 255", "flag": "not found", "looked": "wide comb 5.7: for spruce only two red values (needle 89, bark 55)", "until_then": "ask Luke for one photo of a rotten spruce log, without snow. Until he has given one and said yes to it, painting stops"}
+   },
+   "detail": {},
+   "made_from": []
+  },
+  {
+   "id": "bark-flake",
+   "name": "Flake of spruce bark",
+   "recipe": "flake",
+   "recipe_state": "none",
+   "from_trees": ["norway-spruce"],
+   "laid": false,
+   "why_not": "no source gives its size, and little falls",
+   "length": {"unit": "cm", "flag": "not found", "looked": "species page: 'finely flaking'; wide comb 6.2", "until_then": "lay none"},
+   "thickness": {"unit": "mm", "flag": "not found", "looked": "as the length", "until_then": "lay none"},
+   "count_nature": {"unit": "per m2", "flag": "not found", "looked": "Finnish tables: weight only", "until_then": "lay none"},
+   "count_laid": {"unit": "per m2", "flag": "not found", "looked": "as the length", "until_then": "lay none"},
+   "spread": [],
+   "sunk": {"unit": "%", "flag": "not found", "looked": "no source", "until_then": "lay none"},
+   "colours": {
+    "outside": {"rgb": [111, 101, 85], "typ": 102, "unit": "of 255", "flag": "estimated", "src": "juola", "at": "figure 3, read by eye by research C, spruce and pine bark together", "off": "source", "note": "another source gives red 55 for spruce bark (wide comb 5.7). Settle it before painting", "basis": "read by eye off a figure, spruce and pine bark together; the paper is second hand"}
+   },
+   "detail": {},
+   "made_from": []
+  },
+  {
+   "id": "stripped-cone",
+   "name": "Cone core, stripped by a squirrel",
+   "recipe": "cone",
+   "recipe_state": "none",
+   "from_trees": ["norway-spruce"],
+   "laid": false,
+   "why_not": "no number and no size found, and the loose scales round it look like small caps",
+   "length": {"unit": "cm", "flag": "not found", "looked": "wide comb 6.2, Hågvar", "until_then": "lay none"},
+   "thickness": {"unit": "cm", "flag": "not found", "looked": "wide comb 6.2, Hågvar", "until_then": "lay none"},
+   "count_nature": {"unit": "per m2", "flag": "not found", "looked": "wide comb 6.2, Finnish tables count scales by weight only", "until_then": "lay none"},
+   "count_laid": {"unit": "per m2", "flag": "not found", "looked": "as above", "until_then": "lay none"},
+   "spread": [],
+   "sunk": {"unit": "%", "flag": "not found", "looked": "no source", "until_then": "lay none"},
+   "colours": {},
+   "detail": {},
+   "made_from": []
+  }
+ ],
+ "rules": [
+  {
+   "rule": "needles gather at the trunks",
+   "holds": "yes",
+   "laying": "none",
+   "strength": null,
+   "src": "somm22",
+   "at": "pages 331 and 332",
+   "note": "goes in through 'near_trunk' of the needle clump"
+  },
+  {
+   "rule": "moss is thin at the trunks and closed in the gaps",
+   "holds": "yes",
+   "laying": "none",
+   "strength": null,
+   "src": "somm22",
+   "at": "page 332",
+   "note": "the moss stays the flat picture, so nothing is laid for it; weaker in wet coastal forest"
+  },
+  {
+   "rule": "hollows hold more",
+   "holds": "yes",
+   "laying": "hollow",
+   "strength": {"typ": 1.5, "unit": "times", "flag": "guessed", "src": "og", "at": "rules", "basis": "as in old growth"}
+  },
+  {
+   "rule": "things gather along logs",
+   "holds": "yes",
+   "laying": "log",
+   "strength": {"typ": 2, "unit": "times", "flag": "guessed", "src": "og", "at": "rules", "basis": "as in old growth"}
+  },
+  {
+   "rule": "cones sink with age",
+   "holds": "yes",
+   "laying": "none",
+   "strength": {"typ": 2.5, "unit": "cm", "flag": "stand-in", "src": "hagvar", "at": "cone experiment, after 9 years", "from": "one spruce forest of about 50 years at Nordmoen, 40 km north of Oslo. This card is about an old one"},
+   "note": "goes in through 'sunk_old' of the cone"
+  },
+  {
+   "rule": "never spread evenly",
+   "holds": "yes",
+   "laying": "uneven",
+   "strength": {"typ": 30, "unit": "%", "flag": "guessed", "src": "og", "at": "rules", "basis": "as in old growth"}
+  }
+ ],
+ "never": [
+  {"thing": "loose spruce cone scales", "why": "tan, round and as big as small caps"},
+  {"thing": "yellow birch leaves", "why": "they look like chanterelles, and no birch is on this card"},
+  {"thing": "round, pale, smooth things: discs, domed leaves, smooth stones", "why": "they look like caps"}
+ ],
+ "files": [
+  {
+   "id": "museum-cones",
+   "what": "Photo: four Norway spruce cones, QFA0277449",
+   "where": "https://www.gbif.org/occurrence/668785676",
+   "licence": "CC0 in the record; a person must read it on the page",
+   "used_for": "scales of the spruce cone",
+   "of_tree": "norway-spruce",
+   "yes": "not asked"
+  },
+  {
+   "id": "museum-needles",
+   "what": "Scan: about 90 spruce needles, Naturalis AMD.119192",
+   "where": "https://www.gbif.org/occurrence/2512981817",
+   "licence": "not read: the server asks tools to stay away, so a person must open it",
+   "used_for": "shape of the needles",
+   "of_tree": "norway-spruce",
+   "yes": "not asked"
+  },
+  {
+   "id": "plate-1887",
+   "what": "Drawing: Köhler 1887, plate 8",
+   "where": "https://commons.wikimedia.org/wiki/File:K%C3%B6hler%27s_Medizinal-Pflanzen_in_naturgetreuen_Abbildungen_mit_kurz_erl%C3%A4uterndem_Texte_(Plate_8)_BHL303576.jpg",
+   "licence": "public domain, read on its page by the wide comb; read it again before asking",
+   "used_for": "shape of the scales, to look at only",
+   "of_tree": "norway-spruce",
+   "yes": "not asked"
+  },
+  {
+   "id": "photo-D9B79A1D",
+   "what": "Luke's own photo of moss with twigs",
+   "where": "G/exports/oregon_stands_gold/photos_work/",
+   "licence": "his own",
+   "used_for": "colours of dead twigs and rotten wood, borrowed for spruce",
+   "of_tree": "none",
+   "yes": "not asked",
+   "yes_note": "V619 is for the first patch in Oregon only. V409 lets pictures serve both countries, but his yes counts for each file and each forest"
+  }
+ ],
+ "game": {
+  "scene": null,
+  "forest_file": null,
+  "standing_file": null,
+  "places_file": null,
+  "floor_meshes": [],
+  "log_meshes": [],
+  "log_over": {"unit": "m", "flag": "not found", "looked": "no spruce forest file exists", "until_then": "list the loose parts of its log mesh by length, and cut where there is a clear gap (card-fields.md)"},
+  "trunk_meshes": [],
+  "not_trunks": [],
+  "eye_height": {"typ": 1.56, "unit": "m", "flag": "stand-in", "src": "og", "at": "game", "from": "standing place 0 of our old growth"},
+  "light_picture_side": {"unit": "m", "flag": "not found", "looked": "no spruce forest file exists", "until_then": "read it from the file once it is built"},
+  "light_floor": "the needle floor",
+  "light_level": {"unit": "of 255", "flag": "not found", "looked": "no spruce floor picture exists", "until_then": "measure the needle picture as the game draws it (where-to-look.md, part 6), once it is made"},
+  "free_triangles": {"typ": 15164, "unit": "triangles", "flag": "stand-in", "src": "plan", "at": "before part 2, what the limit is", "from": "our new growth, the tighter of the two forests in the game", "note": "borrowed, so it is no pass. A new forest is built with its own room: at least 24,000 under the cap of 1,488,000"},
+  "near_log_share": {"typ": 17, "unit": "%", "flag": "stand-in", "src": "og", "at": "game", "note": "borrowed. The laying tool's command 'measure' counts it once the forest exists", "from": "the first patch in our old growth"},
+  "moss_share": {"typ": 60, "unit": "%", "flag": "guessed", "src": "ours", "at": "chosen for this card", "basis": "between the bare needle mats and the closed carpet; no average is given anywhere"},
+  "standing_places": {"unit": "places", "flag": "not found", "looked": "no spruce forest file exists", "until_then": "comes with the forest file"},
+  "spots": {"unit": "places", "flag": "not found", "looked": "no spruce forest file exists", "until_then": "comes with the forest file"},
+  "phone_pictures": {"unit": "per second", "flag": "not found", "looked": "no spruce forest file exists", "until_then": "measure the forest without pieces first (tests.md, part 4)"},
+  "phone_memory": {"unit": "GB", "flag": "not found", "looked": "no spruce forest file exists", "until_then": "measure the forest without pieces first (tests.md, part 4)"}
+ }
+}
